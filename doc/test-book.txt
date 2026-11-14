@@ -1,0 +1,35 @@
+┌─────────────────────────────────────────────────────┬──────────────────────────────────────────────────────────────────────────┐
+│                        What                         │                                  Where                                   │
+├─────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────┤
+│ The app (page, code, icons)                         │ GitHub Pages, at that URL                                                │
+├──────────────────b───────────────────────────────────┼──────────────────────────────────────────────────────────────────────────┤
+│ Reading the text from photos (OCR)                  │ in your phone's browser; the photo isn't uploaded anywhere               │
+├─────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────┤
+│ Text-reading model                                  │ downloaded once from a public CDN (jsdelivr), then kept on the phone     │
+├─────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────┤
+│ Reading aloud                                       │ your phone calls ElevenLabs directly with your API key                   │
+├─────────────────────────────────────────────────────┼──────────────────────────────────────────────────────────────────────────┤
+│ Your pages, edits, audio, reading position, API key │ saved only on your phone, in the browser's storage; never sent to GitHub │
+└─────────────────────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────┘
+
+
+
+[warm storyteller voice] Kuidas Jaan Viinakuradiga tookord...
+
+[mysterious, slow] Üle etanooliauruse Eestimaa sügistalve libises vari. Kui see riivas mõnda talu, hakkasid lapsed tubades vaikselt nutta tihkuma, kassidel läksid turjakarvad turri, ning ketikoerte niigi kurvad silmad valgusid täis mõrusid ja rähmaseid pisaraid.
+
+[ominous] Kulgemise öös oli ette võtnud hirmsaim kõigist tõbedest. Ohvrite peale ablas jälendik, Eestluse Vaenlane ning Emade Silmavee Kutsuja... [pause] Viinakurat.
+
+[wry] Deemoni majakaks oli üks Türil asuv maks, mis helendas üle Kesk-Eesti nagu tillukene, kolmeliitrine, fluorestseeriv elevandiloode. Viinakuradi silmad ju ainult näevadki selliseid asju. Tema neljakümne-haruline keeleke lööb võbelema, ja kole ning trööstitu saab olema ohvri piin, kui pimedusekandja tema meeled allutab.
+
+[sly, tempting whisper] „Lähme lööme naabri Vanjale taburetiga pähe! Ütleme sellele suurele kutile, et ta on pasakäkk ja seaperse! Magaks täna lumehanges, ah? Võta, võta aga taskust, ega tal endal seda nagunii vaja ei lähe..." [drunk, slurring] „Pohhui! Mis tähendab, et ei lähe rooli?"
+
+[sighs] Kuulsusetud viimased mõtted... [darkly amused] Viinakurat aga muigab ning jätkab oma koledat teekonda.
+
+[warm, conversational] Kutsuvalt plinkiva maksa peremeesorganismiks ehk omanikuks osutus vahel ka Orelipoisi nime kasutav kultusmuusik ning kirjanik Jaan Pehk, kelle kohta Jaak Urmet on Eesti Päevalehes kirjutanud nii:
+
+[gently] „Tema loomingule nii luules kui ka muusikas on omane lapselik naivism. See on päikseline ja helge."
+
+Jaani kirjanikutee algust on kirjeldatud raamatutes „Ema on kajaka juures", Aapo Ilves, kaks tuhat üks, ning „Kanepi kirik", Vahur Afanasjev, kaks tuhat neli. Neljateistkümnendal oktoobril kaks tuhat kuus on Madis Aesma Järva Teatajas teda kirjeldanud nõnda:
+
+[amused] „Lohmakas rõivas, suur kogu, on ikka julgesti üle saja kilo, ja Jaani võimas habe. Välimuse poolest võiks teda vabalt näiteks keskaegseks mungaks või kõuehäälseks õigeusu papiks pidada."
