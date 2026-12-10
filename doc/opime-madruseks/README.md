@@ -11,7 +11,7 @@ Each track is plain text, ready to paste into ElevenLabs.
 The source is `doc/opime-madruseks.zip`, which holds 14 phone photos, on branch `app-v1` (commit `e1049fd`).
 **Pages 111 and 117–118 were not photographed.** Page 111 has the helm orders and pages 117–118 cover stopping a leak.
 The course says those pages are missing and does not guess their content. Adding them is
-[follow-up 002](../todo/002-opimeMadruseksMissingPages.md).
+[issue #3](https://github.com/kasparpalgi/estonian-book-to-audiobook/issues/3).
 
 ## Make the audio
 
