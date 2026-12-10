@@ -65,3 +65,5 @@ context after the first draft. Original request:
 - "15 mm" stanchion holes (p. 113) is printed so in the book. This was checked on the photo.
 
 ## Review of draft 1
+
+_GitHub issue #4 — end the commit subject with `(#4)`._
