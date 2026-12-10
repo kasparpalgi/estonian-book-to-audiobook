@@ -67,3 +67,5 @@ context after the first draft. Original request:
 ## Review of draft 1
 
 _GitHub issue #4 — end the commit subject with `(#4)`._
+
+_From Kanban card `7c9193c9-268a-42ef-a38d-a48ad564ad1d`, moved to the agent list._
