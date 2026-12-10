@@ -1,0 +1,99 @@
+Õpime madruseks. Rada kolm. Ankrule minek, teine osa.
+
+Ankur on vees. Nüüd tuleb teada, kuidas kett käitub, kas ankur peab ja kas laev on õiges kohas. Sellel rajal õpid ketiraportid, ankrutuled ja ankrukera ning ankrukoha kontrolli.
+
+Soojendus.
+
+Küsimus. Kuidas ütled eesti keeles: Let go port anchor? [long pause] Vastus. Ankur vette!
+
+Küsimus. Mida tähendab Slack out the cable? [long pause] Vastus. Ketti järgi lasta!
+
+[pause]
+
+Kuhu kett vaatab.
+
+Sillalt küsitakse: How is the cable leading? Kuhu kett vaatab?
+
+Madrus vaatab ketti ja vastab. Kuus võimalust.
+
+The cable is leading ahead. Kett vaatab ette.
+
+The cable is leading astern. Kett vaatab taha.
+
+The cable is leading to port. Kett vaatab vasakule.
+
+The cable is leading to starboard. Kett vaatab paremale.
+
+The cable is leading round the bow. Kett vaatab üle vööri.
+
+The cable is leading up and down. Kett vaatab otse alla.
+
+Teine küsimus käib keti seisundi kohta. How is the cable growing? Kuidas kett vaatab? Vastus on üks kolmest. The cable is slack. Kett on lõtv. The cable is tight. Kett on pingul. The cable is coming tight. Kett läheb pingule.
+
+Need kaks eesti küsimust on väga sarnased. Jäta meelde nii: kuhu küsib suunda, kuidas küsib seisundit.
+
+Küsimus. Kett ripub vööri alt otse vette. Sillalt küsitakse: Kuhu kett vaatab? Mida vastad? [long pause] Vastus. Kett vaatab otse alla. Inglise keeles: The cable is leading up and down.
+
+[pause]
+
+Kas ankur peab ja kas laev on kohal.
+
+Are the anchors holding? Kas ankrud peavad?
+
+Yes, the anchors are holding. Jaah, ankrud peavad.
+
+No, the anchors are not holding. Ei, ankrud ei hoia.
+
+Is she brought up in position? Kas laev on positsioonil? She tähendab siin laeva.
+
+Yes, she is brought up in position. Jaah, laev on positsioonil.
+
+No, she is not brought up yet. Ei, laev ei ole positsioonil.
+
+Küsimus. Kuidas küsid inglise keeles: Kas ankrud peavad? [long pause] Vastus. Are the anchors holding?
+
+[pause]
+
+Ankrus seisev laev.
+
+Switch on the anchor lights. Lülitage sisse ankrutuled!
+
+Hoist the anchor ball. Tõstke ankrukera!
+
+Ankrukohta kontrollitakse peilungi järgi. Check the anchor position by bearings. Kontrollige ankrukohta peilungi järgi!
+
+Raport kõlab näiteks nii. The anchor position is bearing one-five-zero degrees, distance two nautical miles. Ankrukoht on peilung sada viiskümmend kraadi, distants kaks miili. Distantsi võib anda ka kilomeetrites.
+
+Kontrolli korratakse kindla aja tagant. Check the anchor position every ten minutes. Kontrollige ankrukohta iga kümne minuti järel!
+
+Küsimus. Laev on ankrus. Millised kaks käsku annavad teistele märku, et laev seisab ankrus? [long pause] Vastus. Lülitage sisse ankrutuled! Ja: Tõstke ankrukera!
+
+[pause]
+
+Harjutus. Ütle eesti keeles.
+
+How is the cable leading? [long pause] Kuhu kett vaatab?
+
+The cable is slack. [long pause] Kett on lõtv.
+
+No, the anchors are not holding. [long pause] Ei, ankrud ei hoia.
+
+Hoist the anchor ball. [long pause] Tõstke ankrukera!
+
+The cable is leading round the bow. [long pause] Kett vaatab üle vööri.
+
+Check the anchor position by bearings. [long pause] Kontrollige ankrukohta peilungi järgi!
+
+[pause]
+
+Kokkuvõte.
+
+Kuhu kett vaatab, küsib suunda: ette, taha, vasakule, paremale, üle vööri või otse alla.
+
+Kuidas kett vaatab, küsib seisundit: lõtv, pingul või läheb pingule.
+
+Ankru kohta küsitakse, kas ankrud peavad. Laeva kohta, kas laev on positsioonil.
+
+Ankrus laev näitab end ankrutulede ja ankrukeraga ning ankrukohta kontrollitakse peilungi järgi kindla aja tagant.
+
+Järgmisel rajal tõstame ankru üles ja lahkume ankrukohast.

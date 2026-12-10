@@ -1,0 +1,65 @@
+Õpime madruseks. Rada kakskümmend neli. Tuletõrjuja varustus, tuletõrjepostid ja IFEX.
+
+Sellel rajal õpid, mis on tuletõrjuja komplektis, kes tohib kasutada hingamisaparaati, kus asuvad tuletõrjepostid ja kuidas töötab impulss-tulekustutussüsteem IFEX.
+
+Soojendus.
+
+Küsimus. Kes võib minna suitsu täis ruumi? [long pause] Vastus. Ainult hingamisaparaadiga inimene, keda kindlustab teine hingamisaparaadiga inimene.
+
+Küsimus. Mis on masinaruumi tulekahju neli sammu? [long pause] Vastus. Hermetiseerida, kõik lahkuvad, täita süsihappegaasiga, hiljem kontrollib hingamisaparaadiga mehaanik.
+
+[pause]
+
+Esimene osa: tuletõrjuja komplekt.
+
+Laeval peab olema vähemalt kaks komplekti tuletõrjuja varustust. Komplektis on viis asja. Esiteks tuletõrjuja kaitseriietus. Teiseks kiiver, saapad ja kindad. Kolmandaks kaitsevöö tulekindla julgestusliini ja karabiiniga. Neljandaks plahvatusohutu elektrilamp ja kirves. Viiendaks suruõhuga töötav isoleeritud hingamisaparaat, näiteks Spiromatic või Dräger, ja lisaks vähemalt kaks komplekti tagavaraballoone.
+
+Mälukonks, viis sõna: riietus, kiiver, vöö, lamp, aparaat.
+
+Suurtel laevadel on ka teist tüüpi hingamisaparaate, näiteks Elsa, millel on väike suruõhuballoon. Seepärast on need mõeldud lühiajaliseks kasutamiseks. Neid antakse laevapere liikmetele, et nad saaksid vajadusel suitsustest ruumidest välja tulla. Reisilaevas peavad need olema igas vertikaaltsoonis. Raamatus on foto aparaadist Sabre Elsa.
+
+Individuaalset hingamisaparaati võib kasutada ainult inimene, kes on saanud õppetreeningkeskuses vastava väljaõppe ja kellel on vastav tunnistus.
+
+Küsimus. Mitu komplekti tuletõrjuja varustust peab laeval vähemalt olema? [long pause] Vastus. Kaks.
+
+Küsimus. Milleks on väikese ballooniga Elsa-tüüpi aparaat? [long pause] Vastus. Lühiajaliseks kasutamiseks, et laevapere liige saaks suitsustest ruumidest välja tulla.
+
+[pause]
+
+Teine osa: tuletõrjepostid ja tuletõrje vahimadrus.
+
+Tuletõrjevahendid jaotatakse laeva tuletõrjepostidele. Üks tuletõrjepost on kindlasti masinaruumis. Reisilaevadel ja masinaruumis peavad tuletõrjevoolikud olema alati kraanide külge ühendatud.
+
+Reisilaeval, kus on üle kolmekümne kuue reisija, teeb tuletõrje vahimadrus, inglise keeles fire patrol, kindla aja tagant regulaarseid ringkäike, et tulekolle kohe avastada.
+
+Küsimus. Kus peavad tuletõrjevoolikud olema alati kraanide külge ühendatud? [long pause] Vastus. Reisilaevadel ja masinaruumis.
+
+Küsimus. Millal on vaja fire patrol ringkäike? [long pause] Vastus. Reisilaeval, kus on üle kolmekümne kuue reisija.
+
+[pause]
+
+Kolmas osa: IFEX.
+
+IFEX impulss-tulekustutussüsteem töötati välja aastal tuhat üheksasada üheksakümmend neli Saksamaal. Komplekt koosneb püstolist ja kahest balloonist. Ühes on vesi kuue baari surve all, teises õhk kahekümne viie baari surve all. Püstolis on vee- ja õhusilinder ning nende vahel klapp.
+
+Päästikule vajutades avaneb klapp kahekümneks tuhandikuks sekundiks. Vesi lendab tulekoldesse väga suure kiirusega, nelisada kilomeetrit tunnis. Kiiruse annab suruõhk. Lennu ajal muudab õhutakistus veepiisad imeväikseks: seitsmesajalt mikronilt saja mikronini.
+
+Tavaliselt saab ühe liitri veega katta viis koma kaheksa ruutmeetrit. Impulsstehnoloogiaga kuni kuuskümmend ruutmeetrit. Ka jahutus on parem: tuhat kraadi langeb mõne sekundiga neljakümne kraadini. Tulekolle kustub väga kiiresti.
+
+Süsteemi eelis on see, et väikese veehulgaga saab kustutada suure tulekolde. Paljudes riikides on meetodit edasi arendatud ning seda kasutatakse tuletõrjeautodel, tuletõrjelennukitel ja tunnelites.
+
+Küsimus. Miks on IFEX tõhus? [long pause] Vastus. Suruõhk paiskab vee suure kiirusega ja piisad muutuvad imeväikseks. Üks liiter katab kuni kuuskümmend ruutmeetrit ning jahutus on väga kiire.
+
+[pause]
+
+Kokkuvõte.
+
+Vähemalt kaks tuletõrjuja komplekti: riietus, kiiver, saapad ja kindad, vöö liiniga, lamp ja kirves ning suruõhuaparaat koos tagavaraballoonidega.
+
+Väikese ballooniga aparaat on põgenemiseks suitsust. Hingamisaparaati kasutab ainult väljaõppe ja tunnistusega inimene.
+
+Tuletõrjepost on alati ka masinaruumis. Üle kolmekümne kuue reisijaga reisilaeval käib fire patrol ringkäikudel.
+
+IFEX kustutab vähese veega: kuus ja kakskümmend viis baari, nelisada kilomeetrit tunnis, kuni kuuskümmend ruutmeetrit liitri kohta.
+
+Järgmisel rajal: hädasignaalid.
