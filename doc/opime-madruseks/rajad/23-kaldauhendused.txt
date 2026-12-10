@@ -1,6 +1,6 @@
 Õpime madruseks. Rada kakskümmend kolm. Rahvusvaheline kaldaühendus.
 
-Kaldaühenduse kaudu saab laev tuletõrjevett kaldalt. Sellel rajal õpid, millisel laeval see peab olema, kus seda hoitakse ja millised on selle mõõdud. Kuuled ka kahte teist kaldaühendust, mida sellega segi ajada ei tohi.
+Kaldaühenduse kaudu saab laev tuletõrjevett kaldalt.
 
 Soojendus.
 
@@ -18,7 +18,7 @@ Kaldaühendust hoitakse nähtaval kohal punases kastis, millel on pealkiri Inter
 
 Kaldaühenduse muhv peab olema samasugune nagu laeva tuletõrjevoolikute muhvid.
 
-Raamatu fotodel on kaldaühendused Storz-tsee tüüpi ja viiekümne kahe millimeetrise väliskeermega. Komplekti kuuluvad poldid seibide muhviga, mutrid ja kummist rõngastihend. Meenuta: tuletõrjevahendite loetelus oli kaldaühendus koos rõngastihendi, nelja poldi ja mutri ning kaheksa seibiga.
+Meenuta: tuletõrjevahendite loetelus oli kaldaühendus koos rõngastihendi, nelja poldi ja mutri ning kaheksa seibiga.
 
 Küsimus. Millisel laeval peab olema rahvusvaheline kaldaühendus? [long pause] Vastus. Igal laeval kogumahutavusega viissada ja rohkem. Nii nõuab SOLAS.
 
@@ -26,15 +26,13 @@ Küsimus. Kus kaldaühendust hoitakse? [long pause] Vastus. Nähtaval kohal puna
 
 [pause]
 
-Teine osa: tuletõrjevee kaldaühenduse mõõdud. Need on tähtsad.
+Teine osa: tuletõrjevee kaldaühenduse mõõdud.
 
 Ääriku välimine läbimõõt on sada seitsekümmend kaheksa millimeetrit. Ääriku sisemine läbimõõt on kuuskümmend neli millimeetrit. Ääriku paksus on neliteist koma viis millimeetrit.
 
 Poldiaugud: neli auku, igaüks üheksateist millimeetrit. Aukude keskpunktid on ringil, mille läbimõõt on sada kolmkümmend kaks millimeetrit.
 
 Poldid ja mutrid: neli tükki, läbimõõt kuusteist millimeetrit, pikkus viiskümmend millimeetrit.
-
-Mälukonks: neli auku ja neli polti. Auk üheksateist, polt kuusteist. Väljast sada seitsekümmend kaheksa, seest kuuskümmend neli.
 
 Küsimus. Mitu poldiauku on tuletõrjevee kaldaühendusel ja kui suured? [long pause] Vastus. Neli auku, igaüks üheksateist millimeetrit.
 
@@ -48,24 +46,20 @@ Kolmas osa: pilsivesi ja fekaalvesi.
 
 Laeval peavad olema ka MARPOL konventsioonile vastavad kaldaühendused pilsivee ja fekaalvee pumpamiseks kail asuvatesse mahutitesse. Nende otstarve on rangelt reguleeritud, seepärast ei tohi neid üksteisega asendada. Selleks on kõigil ühendustel erinevad rahvusvahelised standardmõõdud.
 
-Järgmisi numbreid ei pea pähe õppima, need on teadmiseks. Kõik mõõdud on millimeetrites.
+Pilsivee äärikul on kuus auku, igaüks kakskümmend kaks millimeetrit. Fekaalvee äärikul on neli auku, igaüks kaheksateist millimeetrit. Kõik mõõdud on raamatu tabelis leheküljel sada kakskümmend neli.
 
-Pilsivee ühendus: ääriku välimine läbimõõt kakssada viisteist, poldiaukude ring sada kaheksakümmend kolm, kuus auku läbimõõduga kakskümmend kaks, paksus kakskümmend, kuus polti läbimõõduga kakskümmend.
-
-Fekaalvee ühendus: välimine läbimõõt kakssada kümme, poldiaukude ring sada seitsekümmend, neli auku läbimõõduga kaheksateist, paksus kuusteist, neli polti läbimõõduga kuusteist millimeetrit.
-
-Küsimus. Miks ei saa tuletõrjevee, pilsivee ja fekaalvee ühendusi omavahel vahetada? [long pause] Vastus. Nende otstarve on rangelt reguleeritud ja neil kõigil on erinevad standardmõõdud.
+Küsimus. Miks ei tohi tuletõrjevee, pilsivee ja fekaalvee ühendusi omavahel vahetada? [long pause] Vastus. Nende otstarve on rangelt reguleeritud ja neil kõigil on erinevad standardmõõdud.
 
 [pause]
 
 Kokkuvõte.
 
-Rahvusvaheline kaldaühendus on SOLAS nõue alates kogumahutavusest viissada. Parem kaks, kummaski pardas üks.
+Rahvusvaheline kaldaühendus on SOLASi nõue alates kogumahutavusest viissada. Parem kaks, kummaski pardas üks.
 
 Punane kast, pealkiri International Shore Connection, muhv sama mis laeva voolikutel.
 
-Tuletõrjevee äärik: sada seitsekümmend kaheksa väljast, kuuskümmend neli seest, neliteist koma viis paksust, neli auku üheksateist, neli polti kuusteist korda viiskümmend.
+Tuletõrjevee äärik millimeetrites: väljast sada seitsekümmend kaheksa, seest kuuskümmend neli, paksus neliteist koma viis. Neli auku, läbimõõt üheksateist. Neli polti, läbimõõt kuusteist, pikkus viiskümmend.
 
-Pilsi- ja fekaalvee ühendused on MARPOL järgi ja teiste mõõtudega, et neid ei saaks segi ajada.
+Pilsi- ja fekaalvee ühendused vastavad MARPOLi nõuetele ja on teiste mõõtudega. Ühendusi ei tohi üksteisega asendada.
 
 Järgmisel rajal: tuletõrjuja varustus, tuletõrjepostid ja IFEX.

@@ -1,10 +1,10 @@
 Õpime madruseks. Rada neli. Ankrult lahkumine.
 
-Nüüd teeme vastupidi: ankur tuleb põhjast lahti ja tagasi klüüsi. Kuuled küsimusi keti pikkuse ja raskuse kohta ning lõpuraporteid ankru seisukorra kohta. Paljusid sõnu tunned juba.
+Nüüd teeme vastupidi: ankur tuleb põhjast lahti ja tagasi klüüsi. Paljusid sõnu tunned juba.
 
 Soojendus.
 
-Küsimus. Kuidas vastad inglise keeles, kui kett läheb otse alla? [long pause] Vastus. The cable is leading up and down.
+Küsimus. Kuidas vastad inglise keeles, kui kett vaatab otse alla? [long pause] Vastus. The cable is leading up and down.
 
 Küsimus. Mida tähendab Hoist the anchor ball? [long pause] Vastus. Tõstke ankrukera!
 
@@ -58,8 +58,6 @@ The anchor is foul. Ankur on must, risune.
 
 The anchor is secured. Ankur on kinnitatud.
 
-Raamatu eesti raportite hulgas on veel: Ankrud on puhtad.
-
 Küsimus. Mida tähendab The anchor is aweigh? [long pause] Vastus. Ankur põhjast lahti!
 
 Küsimus. Ankur on jõudnud klüüsi. Kuidas raporteerid inglise keeles? [long pause] Vastus. The anchor is home.
@@ -86,7 +84,7 @@ The anchor is secured. [long pause] Ankur on kinnitatud.
 
 Kokkuvõte.
 
-Ankrult lahkumine on kindel jada: kui palju ketti on vees, valmis hiivamiseks, ankrupeli ühendada, hiivata.
+Ankrult lahkumise järjekord: küsitakse, kui palju ketti on vees, valmistutakse, ühendatakse ankrupeli ja hiivatakse.
 
 Hiivamise ajal küsitakse, kuidas kett tuleb: raskelt, väga raskelt või kergelt.
 

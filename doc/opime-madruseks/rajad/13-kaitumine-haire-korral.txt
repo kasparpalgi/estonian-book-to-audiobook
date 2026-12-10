@@ -1,6 +1,6 @@
 Õpime madruseks. Rada kolmteist. Kuidas käituda häire korral.
 
-Häire võib tulla ka keset ööd ja siis peab tegevus olema juba selge. Sellel rajal õpid kindla tegevuste jada kajutis, päästevesti reegli ja selle, mida teed pärast kajutist lahkumist.
+Häire võib tulla ka keset ööd ja siis peab tegevus olema juba selge.
 
 Soojendus.
 
@@ -28,19 +28,21 @@ Seitsmendaks kustutad lahkudes valguse.
 
 Ja ust sa ei lukusta.
 
-Mälukonks: liigu mõttes inimeselt ukseni. Kaaslane, riided, taskud, illuminaator, elekter, vest, valgus, uks.
+Jäta meelde nii: liigu mõttes inimeselt ukseni. Kaaslane, riided, taskud, illuminaator, elekter, vest, valgus, uks.
 
-Enne kui edasi räägin, arva: miks kajutiust ei lukustata? [long pause] Vastus. Et saaks kontrollida, kas inimesed on lahkunud.
+Arva: miks kajutiust ei lukustata? [long pause] Vastus. Et saaks kontrollida, kas inimesed on lahkunud.
 
 Küsimus. Kujuta ette: kell on kolm öösel ja kõlab seitse lühikest ja üks pikk signaal. Su kajutikaaslane magab. Mida teed esimesena? [long pause] Vastus. Äratan kajutikaaslase.
 
-Küsimus. Nimeta kajuti seitse tegevust järjekorras. [long pause] Vastus. Äratan kaaslase, riietun soojalt, dokumendid ja raha taskusse, illuminaator ja ventilatsioon kinni, elektritarbijad välja, päästevest või termokostüüm kaasa, valgus kustu. Uks jääb lukustamata.
+Harjutus. Ütle, mis on järgmine tegevus. Kaaslane on ärkvel. [long pause] Soojad riided selga. [short pause] Riided on seljas. [long pause] Dokumendid ja raha taskusse. [short pause] Taskud on täis. [long pause] Illuminaator ja ventilatsioon kinni. [short pause] Avad on kinni. [long pause] Elektritarbijad välja. [short pause] Elekter on väljas. [long pause] Päästevest või termokostüüm kaasa. [short pause] Vest on käes. [long pause] Valgus kustu, uks lukustamata.
+
+Küsimus. Nimeta kajuti seitse tegevust järjekorras. [long pause] Vastus. Kaaslane üles, soojad riided selga, dokumendid ja raha taskusse, illuminaator ja ventilatsioon kinni, elektritarbijad välja, päästevest või termokostüüm kaasa, valgus kustu. Uks jääb lukustamata.
 
 [pause]
 
 Teine osa: päästevest.
 
-Enne kui edasi räägin, arva: kas paned päästevesti selga kohe, kui kõlab üldise hädaohu signaal? [long pause] Vastus. Ei. Päästevest pannakse selga siis, kui antakse käsklus laevalt lahkuda.
+Arva: kas pead päästevesti selga panema kohe, kui kõlab üldise hädaohu signaal? [long pause] Vastus. Ei pea. Päästevest pannakse selga siis, kui antakse käsklus laevalt lahkuda.
 
 Teiste häirete korral võid päästevesti selga panemata jätta, sest see võib segada tegutsemist. Aga hoia seda käepärast.
 
@@ -52,9 +54,7 @@ Kolmas osa: pärast kajutit.
 
 Kui juhtkonnalt tuleb täiendavat infot, hakkad tegutsema häirete plaani ja tegeliku olukorra järgi.
 
-Alati ei saa tegutseda plaani järgi, sest kõiki olukordi ei ole võimalik ette näha. Siis tegutsed laeva juhtkonna või kaldal päästeteenistuse töötajate juhtnööride järgi.
-
-Küsimus. Olukord ei vasta plaanile. Kelle juhtnööride järgi tegutsed? [long pause] Vastus. Laeva juhtkonna või kalda päästeteenistuse töötajate juhtnööride järgi.
+Alati ei saa tegutseda plaani järgi, sest kõiki olukordi ei ole võimalik ette näha. Arva: kelle juhtnööride järgi siis tegutsed? [long pause] Vastus. Laeva juhtkonna või kalda päästeteenistuse töötajate juhtnööride järgi.
 
 [pause]
 
@@ -62,9 +62,7 @@ Neljas osa: pane tähele.
 
 Kõik laevapere liikmed peavad alati teadma häirete signaale ja oma isiklikke kohustusi häire korral. Neid kontrollitakse õppehäirete ajal ja laeva kontrollimisel sadamas.
 
-Laev võidakse seisma panna, kui laevapere liikmed ei tea oma kohustusi või ei oska kasutada tulekustutus- ja päästevahendeid.
-
-Küsimus. Mis võib juhtuda, kui laevapere ei tea oma kohustusi? [long pause] Vastus. Laev võidakse seisma panna.
+Arva: mis võib juhtuda, kui laevapere liikmed ei tea oma kohustusi? [long pause] Vastus. Laev võidakse seisma panna. Sama võib juhtuda, kui nad ei oska kasutada tulekustutus- ja päästevahendeid.
 
 [pause]
 

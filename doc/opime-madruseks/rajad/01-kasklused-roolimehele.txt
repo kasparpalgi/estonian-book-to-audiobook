@@ -1,14 +1,12 @@
 Õpime madruseks. Rada üks. Käsklused roolimehele.
 
-Kõik madrused peavad teadma, mida roolikäsklused tähendavad. Nad peavad oskama tegutseda ja vastata vahitüürimehele. Sellel rajal õpid, kuidas käsklus liigub vahitüürimehelt madrusele ja tagasi. Lisaks õpid inglise tekisõnad, mida vajad järgmistel radadel.
+Kõik madrused peavad teadma, mida roolikäsklused tähendavad. Nad peavad oskama tegutseda ja vastata vahitüürimehele.
 
 [pause]
 
-Roolis seismine on omaette kunst. Mitte igast madrusest ei saa suure laeva esmaklassilist roolimeest. Sellist roolimeest kutsutakse rooli eriti rasketes tingimustes.
+Roolis seismine on omaette kunst. Kaasajal on kõik madrused roolimadrused. Iga päev neid rooli ei kutsuta, sest seda tööd teeb automaatrool. Kitsustes, kanalites ja tiheda liiklusega piirkondades on aga roolimees asendamatu.
 
-Kaasajal on laevades vähe madruseid. Neid ei jagata enam roolimadrusteks ja tekimadrusteks. Kõik on roolimadrused. Iga päev neid rooli ei kutsuta, sest seda tööd teeb automaatrool. Kitsustes, kanalites ja tiheda liiklusega piirkondades on aga roolimees asendamatu.
-
-Madrus peab teadma kõiki laeva käsklusi kolmes keeles: eesti, vene ja inglise keeles. Sest pole teada, missugusest rahvusest on vahitüürimees või kapten. Kõige enam on levinud ingliskeelsed väljendid.
+Madrus peab teadma kõiki laeva käsklusi kolmes keeles: eesti, vene ja inglise keeles, sest pole teada, missugusest rahvusest on vahitüürimees või kapten. Kõige enam on levinud ingliskeelsed väljendid.
 
 Küsimus. Kus on roolimees asendamatu, kuigi laeval on automaatrool? [long pause] Vastus. Kitsustes, kanalites ja tiheda liiklusega piirkondades.
 
@@ -26,7 +24,7 @@ Kolmandaks, kui rool on vasakus poordis, teatab madrus: Rool vasakus poordis!
 
 Lõpuks vastab vahitüürimees: Hästi!
 
-Käsk, kordus, teade, Hästi. Kordusest kuuleb vahitüürimees, et käsk jõudis kohale.
+Jäta meelde: käsk, kordus, teade, Hästi.
 
 Nüüd oled sina roolimadrus. Vahitüürimees ütleb: Rool vasakusse poordi! [long pause] Jah! Rool vasakusse poordi! [short pause] Rool on jõudnud vasakusse poordi. Mida teatad? [long pause] Rool vasakus poordis! [short pause] Ja vahitüürimees vastab: Hästi!
 
@@ -36,36 +34,36 @@ Raamatu lehekülg sada üksteist selles kursuses puudub. Seepärast teisi roolik
 
 Nüüd sõnastik: kuusteist inglise sõna, mida kuuled järgmistel radadel.
 
-Port on vasak parras. Starboard on parem parras.
+Port: vasak parras. Starboard: parem parras.
 
-Bow on vöör, laeva esiots. Stern on ahter. Aft tähendab ahtris.
+Bow: vöör, laeva esiots. Stern: ahter. Aft: ahtris.
 
-Ahead tähendab ette. Astern tähendab taha.
+Ahead: ette. Astern: taha.
 
-Cable on ankrukett. Sildumisel tähendab cable trossi.
+Cable: ankrukett. Sildumisel tähendab cable trossi.
 
-Shackle on seekel. Ankruketi pikkust loetakse seeklites.
+Shackle: seekel. Ankruketi pikkust loetakse seeklites.
 
-Windlass on ankrupeli.
+Windlass: ankrupeli.
 
-Tug on puksiir. Towing line on puksiirots.
+Tug: puksiir. Towing line: puksiirots.
 
-Heaving line on viskeliin. Bitts on poller.
+Heaving line: viskeliin. Bitts: pollar.
 
-Headrope on vööriots. Sternrope on ahtriots.
+Headrope: vööriots. Sternrope: ahtriots.
 
-Ütle eesti keeles. Starboard. [long pause] Parem parras. [short pause] Astern. [long pause] Taha. [short pause] Windlass. [long pause] Ankrupeli. [short pause] Heaving line. [long pause] Viskeliin. [short pause] Bitts. [long pause] Poller. [short pause] Port. [long pause] Vasak parras.
+Ütle eesti keeles. Starboard. [long pause] Parem parras. [short pause] Astern. [long pause] Taha. [short pause] Windlass. [long pause] Ankrupeli. [short pause] Heaving line. [long pause] Viskeliin. [short pause] Bitts. [long pause] Pollar. [short pause] Port. [long pause] Vasak parras.
 
 [pause]
 
 Kokkuvõte.
 
-Automaatrool teeb igapäevase töö, aga kitsas ja tihedas liikluses on vaja inimest roolis.
+Automaatrool teeb igapäevase töö, aga kitsustes, kanalites ja tihedas liikluses on vaja inimest roolis.
 
 Käsklusi tuleb osata kolmes keeles. Kõige levinum on inglise keel.
 
 Käskluse ring: vahitüürimees käsib, madrus kordab, madrus teatab, vahitüürimees vastab Hästi.
 
-Port on vasak, starboard on parem.
+Port: vasak. Starboard: parem.
 
 Järgmisel rajal läheme ankrule.

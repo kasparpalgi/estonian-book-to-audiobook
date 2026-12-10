@@ -1,6 +1,6 @@
 Õpime madruseks. Rada kümme. Lootsitrepi paigaldus.
 
-Trepp on valmis, nüüd tuleb see õigesti paigaldada. Sellel rajal õpid trepi kinnitamist üle umbreelingu, varustust trepi kõrval ja seda, mis muutub kõrge parda puhul.
+Trepp on valmis, nüüd tuleb see õigesti paigaldada.
 
 Soojendus.
 
@@ -16,13 +16,13 @@ Natuke lihtsam on, kui reelingus või umbreelingus on uks.
 
 Kui ust ei ole, pannakse trepp üle umbreelingu. Trepp kinnitatakse seeklitega tekil olevate aasade külge ja tõstetakse üle reelingu parda taha.
 
-Umbreelingu käsipuul, kummalgi pool treppi, peavad olema augud tugivarraste jaoks, igaüks viisteist millimeetrit. Tugivardad torgatakse läbi aukude, kinnitatakse tekil olevatesse pesadesse ja lukustatakse splintidega.
+Umbreelingu käsipuul, kummalgi pool treppi, peavad olema augud tugivarraste jaoks. Raamatu tekstis on augu mõõt viisteist millimeetrit, joonisel aga tugivarda läbimõõt vähemalt kolmkümmend kaks millimeetrit. Tugivardad torgatakse läbi aukude, kinnitatakse tekil olevatesse pesadesse ja lukustatakse splintidega.
 
 Käsipuust kõrgemale jääb tugivarrast sada kakskümmend sentimeetrit. Tugivardad on soovitav värvida kollaste ja mustade horisontaalsete vöötidega, iga vööt kümme sentimeetrit lai.
 
-Enne kui edasi räägin, arva: milleks loots tugivardaid vajab? [long pause] Vastus. Neist hoiab loots kinni, kui ta reelingule ronib.
+Arva: milleks loots tugivardaid vajab? [long pause] Vastus. Neist hoiab loots kinni, kui ta reelingule ronib.
 
-Küsimus. Kuidas tugivardad kinnitatakse? [long pause] Vastus. Läbi käsipuu aukude tekil olevatesse pesadesse ja lukustatakse splintidega.
+Küsimus. Kuidas tugivardad kinnitatakse? [long pause] Vastus. Need torgatakse läbi käsipuu aukude tekil olevatesse pesadesse ja lukustatakse splintidega.
 
 [pause]
 
@@ -44,11 +44,9 @@ Siis kasutatakse lootsitreppi koos paraadtrepiga. Joonise järgi on see kõrge p
 
 Lootsitrepp peab ulatuma vähemalt kaks meetrit üle paraadtrepi alumise platvormi.
 
-Paraadtrepp toetub kindlalt vastu laeva külge ja on suunatud ahtri poole. Kalle on kõige rohkem viiskümmend viis kraadi. Alumine platvorm on horisontaalne. Soovitavad on jäigad käsipuud.
+Paraadtrepp on suunatud ahtri poole. Kalle on kõige rohkem viiskümmend viis kraadi. Alumine platvorm on horisontaalne. Soovitavad on jäigad käsipuud.
 
 Mõlemad trepid toetuvad kindlalt vastu laeva külge. Ohvitser on sillaga ühenduses.
-
-Joonisel on veel märge: kolm kuni seitse meetrit, olenevalt lootsikaatri suurusest ja lainetuse kõrgusest. Ja soovitatav on üheksa meetri märk.
 
 Küsimus. Kui palju peab lootsitrepp ulatuma üle paraadtrepi alumise platvormi? [long pause] Vastus. Vähemalt kaks meetrit.
 
@@ -66,9 +64,9 @@ Küsimus. Kujuta ette: kontrollid tekki enne lootsi tulekut. Nimeta viis asja. [
 
 Kokkuvõte.
 
-Ilma ukseta läheb trepp üle umbreelingu: seeklid aasade külge, tugivardad pesadesse ja splindid peale.
+Ilma ukseta läheb trepp üle umbreelingu: seeklid aasade külge, tugivardad pesadesse ja splindid ette.
 
-Tugivardad tõusevad käsipuust sada kakskümmend sentimeetrit ja neil on kümnesentimeetrised kollased ja mustad vöödid.
+Tugivardad tõusevad käsipuust sada kakskümmend sentimeetrit.
 
 Trepi juures on päästerõngas tule ja liiniga ning viskeliin portfelli jaoks.
 

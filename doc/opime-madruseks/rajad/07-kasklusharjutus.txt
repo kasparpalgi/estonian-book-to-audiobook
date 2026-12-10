@@ -1,6 +1,6 @@
 Õpime madruseks. Rada seitse. Käskluste segaharjutus.
 
-See rada on puhas harjutus. Käsklused tulevad segamini: roolimees, ankur, puksiir ja sildumine. Segamini harjutamine on raskem, aga just see jätab käsud kindlalt meelde. Ütle vastus valjusti enne, kui mina selle ütlen.
+See rada on puhas harjutus. Käsklused tulevad segamini: roolimees, ankur, puksiir ja sildumine. Segamini harjutamine on raskem, aga just nii jäävad käsud kindlalt meelde. Ütle vastus valjusti enne, kui mina selle ütlen.
 
 [pause]
 
@@ -66,7 +66,21 @@ Let go! [long pause] Anda ära!
 
 Unmoor! [long pause] Ära anda sildumisotsad!
 
-Walk out the anchor. [long pause] Lasta ankrud välja!
+Walk out the anchors. [long pause] Lasta ankrud välja!
+
+[pause]
+
+Viies ring. Neid lauseid kuulsid ainult ühel rajal.
+
+Is she brought up in position? [long pause] Kas laev on positsioonil?
+
+Switch on the anchor lights. [long pause] Lülitage sisse ankrutuled!
+
+Slack away towing line. [long pause] Laske puksiirotsa järele!
+
+Make fast! [long pause] Kinnitada!
+
+Haul the slack! [long pause] Võtta sisse trossi lõtk!
 
 [pause]
 
@@ -74,10 +88,10 @@ Kokkuvõte.
 
 Let go tähendab ankru puhul Ankur vette, puksiiri puhul Anda ära puksiirots ja sildumisel Anda ära.
 
-Check tähendab alati pidurdamist: ketti kinni pidada või otsa pidurdada.
+Keti ja otsa puhul tähendab check pidurdamist: ketti kinni pidada, otsa pidurdada. Aga Check the anchor position tähendab: kontrollige ankrukohta.
 
-Kuhu küsib ketisuunda, kuidas küsib keti seisundit.
+Kuhu kett vaatab? See küsib suunda. Kuidas kett vaatab? See küsib, kas kett on lõtv või pingul. Kuidas kett tuleb? See küsib raskust.
 
-Kui mõni käsk jäi kõhklema, kuula vastav rada uuesti ja tee see harjutus homme veel kord.
+Kui mõne käsu juures jäid kõhklema, kuula vastav rada uuesti ja tee see harjutus homme veel kord.
 
 Järgmisel rajal: lootsi vastuvõtmine laeval.

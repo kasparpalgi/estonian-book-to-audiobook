@@ -1,6 +1,6 @@
 Õpime madruseks. Rada kuus. Sildumine.
 
-Sildumine tähendab laeva kinnitamist kai äärde otstega. Raamatus on selleks kuusteist käsklust. Jagame need nelja rühma: algus, ahtri taga, otste juhtimine ja lahkumine.
+Sildumiseks on raamatus kuusteist käsklust. Jagame need nelja rühma: algus, ahtri taga, otste juhtimine ja lahkumine.
 
 Soojendus.
 
@@ -38,7 +38,7 @@ Check your headrope! Pidurdada vööriots!
 
 Check your sternrope! Pidurdada ahtriots!
 
-Pane tähele: check tähendab pidurdamist. Ankrul oli sama sõna: Check the cable. Ketti kinni pidada!
+Pane tähele: otsa puhul tähendab check pidurdamist. Ankruketi juures oli sama sõna: Check the cable. Ketti kinni pidada!
 
 Slacken! Slack away! Järgi lasta!
 

@@ -1,6 +1,6 @@
 Õpime madruseks. Rada kakskümmend üks. Pulberkustuti ja vahtkustuti.
 
-Milline kustuti millise tule jaoks? Sellel rajal võrdleme kahte kustutit: pulbrit ja vahtu. Kummalgi on oma tugevus ja oma piirang.
+Milline kustuti millise tule jaoks? Võrdleme kahte kustutit: pulbrit ja vahtu.
 
 Soojendus.
 
@@ -24,13 +24,13 @@ Pulberkustutit tuleb lasta kontrollida iga kahe aasta järel.
 
 Küsimus. Kui kaugelt saab pulberkustutiga kustutada? [long pause] Vastus. Neljalt kuni viielt meetrilt.
 
-Küsimus. Mis on pulberkustuti suurim probleem? [long pause] Vastus. Pulber võib kahjustada elektroonikaseadmeid, isegi kõrvalruumis.
+Küsimus. Mida võib kustutuspulber kahjustada? [long pause] Vastus. Elektroonikaseadmeid, isegi kõrvalruumis.
 
 [pause]
 
 Teine osa: vahtkustuti.
 
-Vahtkustuti on töökindel ja väga hea kustutusvõimega esmane tulekustutusvahend, mis võidab üha enam populaarsust. Kustutusaineks on vesi ja spetsiaalne vahuaine.
+Vahtkustuti on töökindel ja väga hea kustutusvõimega esmane tulekustutusvahend. Kustutusaineks on vesi ja spetsiaalne vahuaine.
 
 Vaht on eriti tõhus hõõguvate materjalide kustutamisel. Näiteks vatt, pehme mööbel, tekstiil ja saepuru. Sobib ka tahketele ainetele ja vedelkütustele.
 
@@ -38,11 +38,11 @@ Vahu eelis on täpsus: joa saab suunata täpselt tulekoldesse. Vaht tekitab kül
 
 Vahu puudused. Talvel ei saa vahtkustutit hoida välistingimustes. Seda saab teha ainult siis, kui kustutusaines on külmumisvastased ained. Ja vahtkustutit ei tohi kasutada põlevate elektriseadmete kustutamiseks.
 
-Kantavaid vahtkustuteid praegu enam laialdaselt ei kasutata, sest need ei ole nii universaalsed. Neid asendavad pulberkustutid, mis on universaalsed.
+Kantavaid vahtkustuteid praegu enam laialdaselt ei kasutata. Neid asendavad pulberkustutid, mis on universaalsemad.
 
 Küsimus. Kujuta ette: põleb elektrikilp. Käepärast on vahtkustuti ja pulberkustuti. Kumma võtad? [long pause] Vastus. Pulberkustuti. Hoian vähemalt meetri kaugust. Vahtkustutit ei tohi põlevate elektriseadmete juures kasutada.
 
-Küsimus. Kajutis hõõgub pehme mööbel ja ümberringi on palju elektroonikat. Miks on vaht siin hea valik? [long pause] Vastus. Vaht on tõhus hõõguvate materjalide puhul ja selle saab suunata täpselt koldesse. Pulber võiks elektroonikat kahjustada.
+Küsimus. Kajutis hõõgub pehme mööbel. Miks sobib siia vaht? [long pause] Vastus. Vaht on eriti tõhus hõõguvate materjalide puhul ja joa saab suunata täpselt tulekoldesse.
 
 [pause]
 
@@ -56,7 +56,7 @@ Kaugus: pulber neli kuni viis meetrit, see on tema tugevus.
 
 Kahju: pulber võib rikkuda elektroonikat, vaht tekitab niiskust, aga ainult seal, kuhu sihid.
 
-Talv: vahtkustuti ei talu õues külma, kui seal pole külmumisvastast ainet.
+Talv: vahtkustuti ei talu õues külma, kui selles pole külmumisvastast ainet.
 
 Pulberkustutit kontrollitakse iga kahe aasta järel.
 

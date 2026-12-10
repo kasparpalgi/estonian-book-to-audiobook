@@ -17,16 +17,17 @@ The course says those pages are missing and does not guess their content. Adding
 
 1. In ElevenLabs Text to Speech, use the same voice and model as the app ([`SPEC.md`](../../SPEC.md)):
    Emppu – Deep Finnish Narrator, Eleven v4, Estonian.
-2. Generate track `00` and the drill track `07` first. Check two things:
+2. Generate track `00`, the drill track `07` and track `20` first. Check three things:
    - Is the `[long pause]` long enough to say the answer?
    - Do the English commands sound English?
+   - In the summary of track `20`, does *Aa-klass on... [long pause]* sound like a sentence you are meant to finish?
 
    If the English sounds Estonian-accented, switch the language to auto-detect for the command tracks
    (`01`–`07` and `28`).
 3. Paste one whole file per generation and leave the tags in square brackets as they are.
 4. Name each MP3 like its file, for example `03-ankrule-minek-teine-osa.mp3`, so the tracks sort in order.
 
-The whole course is about 101,000 characters. ElevenLabs bills by character, and every regeneration costs extra.
+The whole course is about 98,000 characters. ElevenLabs bills by character, and every regeneration costs extra.
 
 ## How it teaches
 
@@ -42,16 +43,19 @@ thinking time and an answer. Both are built in, shaped by what learning research
 - **Same shape every track.** Each track follows the same order:
   - warm-up questions on the previous track
   - new material in short parts, each part with questions
-  - a summary
+  - a summary. In tracks `09`, `12`, `16` and `20` you finish its sentences aloud.
   - a teaser for the next track
 - **Command drills.** In the style of Pimsleur, you hear the English command, say the Estonian in the pause,
   then hear it. Track `28` runs the same drill from Estonian to English.
+- **Guess first.** *Arva: …* asks for the answer before the track teaches it.
 - **Scenarios.** Questions like *Kujuta ette …* make you apply a rule, not just repeat it.
+  Track `26` ends with a whole watch told as one story.
+- **Alarms by rhythm.** Tracks `12` and `27` speak the signals as *lühike* and *pikk*, and you name the alarm.
 - **Memory hooks** for lists and numbers:
-  - fire classes: A *asjad*, B *bensiin*, C gas cylinder, D *duralumiinium*, F *fritüür*
-  - pilot-ladder rule: 5, 8, 180
+  - fire classes: A, B, C are solid, liquid, gas, like ice, water and steam; D *duralumiinium*; F *fritüür*
+  - engine-room fire: *välja, kinni, gaas, kontroll*
   - distress signals in six groups: sound, fire and light, flags and shapes, arm signal, radio beacon, dye in the water
-- **Numbers in small doses.** Numbers to learn are repeated. Numbers given for reference only are labelled that way.
+- **Numbers in small doses.** Numbers to learn are repeated. Dimensions you only look up stay in the book's table (p. 124).
 
 **Listening plan:** one track a day, in order. Replay the review tracks one day, three days and one week later.
 
@@ -99,12 +103,14 @@ Check a track before pasting it: `python3 -I check_tracks.py rajad` (length, no 
   IMO standard phrase. `tekst.md` footnotes those three and the course teaches the IMO form.
 - In tug command 7 the book's Estonian swaps port and starboard. The course follows the English
   (port is *vasak*).
+- For an engine-room fire the book mentions sealing the room before everyone leaving it, without numbering the steps.
+  The course teaches *everyone out* first, because the room is then filled with carbon dioxide.
 - Typos in the book are corrected and listed at the end of `tekst.md`.
 
 ## ElevenLabs Eleven v4 facts used (checked 2026-12-10, elevenlabs.io docs)
 
 - Pauses are made with the audio tags `[pause]`, `[short pause]` and `[long pause]`. SSML `<break>` does not work in v4.
-  Too many tags make the voice unstable, so each track uses only a few dozen.
+  The docs give no pause length and no limit on tags. As a precaution each track stays at about 40 or fewer.
 - Numbers, units and abbreviations are written out as words, because the model reads digits and symbols unreliably.
 - The limit is 10,000 characters per generation, according to the v4 FAQ. Tracks stay under 5,000.
 - v4 has no Style or Speed slider. Pace comes from the text and the tags.

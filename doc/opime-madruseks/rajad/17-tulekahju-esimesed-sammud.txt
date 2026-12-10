@@ -1,6 +1,6 @@
 Õpime madruseks. Rada seitseteist. Tulekahju: põhjused ja esimesed sammud.
 
-Raamat ütleb otse: ei ole midagi ohtlikumat kui tulekahju laevas. Sellel rajal õpid tüüpilised tulekahju põhjused, peamise põhimõtte ja selle, mida teed esimestel sekunditel, kui tule avastad.
+Raamat ütleb otse: ei ole midagi ohtlikumat kui tulekahju laevas.
 
 Soojendus.
 
@@ -12,15 +12,17 @@ Küsimus. Mitme tunni pärast loetakse betoon kivistunuks? [long pause] Vastus. 
 
 Esimene osa: põhjused.
 
-Tüüpilised põhjused on need. Hooletu ümberkäimine lahtise tulega. Keevitustööd. Elektriseadmete lühised. Diiselkütus ja õlid, mis satuvad kuumale mootori kollektorile. Akude ja tuleohtlike ainete plahvatamine. Sädemed laeva korstnast. Kustutamata tuletikk või suitsukoni. Õliste kaltsude isesüttimine.
+Jagame tüüpilised põhjused kolme rühma.
 
-Ka mõned laadungid on tuleohtlikud. Trümmides veetav kivisüsi või puuvill võib sageli süttida, rääkimata tankerite plahvatustest. Paljud meritsi veetavad keemilised ained on tule- ja plahvatusohtlikud.
+Hooletus ja töö: lahtine tuli, kustutamata tuletikk või suitsukoni, keevitustööd, õliste kaltsude isesüttimine.
 
-Raamatus on foto põlevast tankerist. Allkiri ütleb: laeval ei täidetud tuleohutuse eeskirju.
+Tehnika: elektriseadmete lühised, diiselkütus ja õlid kuumal mootori kollektoril, akude ja tuleohtlike ainete plahvatamine, sädemed laeva korstnast.
+
+Laadung: ka mõned laadungid on tuleohtlikud. Trümmides veetav kivisüsi või puuvill võib sageli süttida, rääkimata tankerite plahvatustest. Paljud meritsi veetavad keemilised ained on tule- ja plahvatusohtlikud.
 
 Siit tuleb põhimõte, mida iga meremees peab järgima: tulekahju on kergem vältida kui kustutada.
 
-Küsimus. Nimeta neli tulekahju põhjust, mis on seotud masina või elektriga. [long pause] Vastus. Näiteks elektriseadmete lühised, kütus ja õli kuumal kollektoril, akude plahvatamine ja sädemed korstnast.
+Küsimus. Nimeta neli tehnikaga seotud tulekahju põhjust. [long pause] Vastus. Elektriseadmete lühised, kütus ja õli kuumal kollektoril, akude plahvatamine ja sädemed korstnast.
 
 Küsimus. Mis on tuleohutuse põhimõte? [long pause] Vastus. Tulekahju on kergem vältida kui kustutada.
 
@@ -28,7 +30,7 @@ Küsimus. Mis on tuleohutuse põhimõte? [long pause] Vastus. Tulekahju on kerge
 
 Teine osa: väljaõpe.
 
-Tuletõrje on väga laialdane teema. Rahvusvaheliste nõuete järgi peavad kõik enne laevale tööle minekut läbima tuletõrjealase algväljaõppe ja saama praktilise tulekustutamise kogemuse õppetreeningkeskuses. Seal saad põhjalikumad teadmised tulest, tulekahjude põhjustest, tuletõrjevahenditest, signalisatsioonisüsteemidest ja kustutamise meetoditest. Raamatus ja selles kursuses on ainult lühike kokkuvõte.
+Rahvusvaheliste nõuete järgi peavad kõik enne laevale tööle minekut läbima tuletõrjealase algväljaõppe ja saama praktilise tulekustutamise kogemuse õppetreeningkeskuses.
 
 [pause]
 
@@ -46,9 +48,9 @@ Teiseks leia lähim tuletõrje signalisatsiooninupp, et teavitada roolikambris o
 
 Kolmandaks kutsu samal ajal valju häälega appi läheduses olevaid laevapere liikmeid.
 
-Mälukonks: uks, nupp, hääl.
+Jäta meelde: uks, nupp, hääl.
 
-Enne kui edasi räägin, arva: miks on ukse sulgemine nii tähtis? [long pause] Vastus. Ukse sulgemisega takistad tule levikut ja vähendad hapniku juurdepääsu.
+Arva: miks on ukse sulgemine nii tähtis? [long pause] Vastus. See takistab tule levikut ja vähendab hapniku juurdepääsu.
 
 Raamat rõhutab: ainult kiire tegutsemine võib päästa laeva halvimast.
 
@@ -60,11 +62,11 @@ Küsimus. Nüüd on tuli juba lakke jõudnud ja ise kustutada ei õnnestu. Mida 
 
 Kokkuvõte.
 
-Laevas ei ole midagi ohtlikumat kui tuli. Põhjused jagunevad kolme rühma: hooletus, tehnika ja ohtlikud laadungid.
+Laevas ei ole midagi ohtlikumat kui tuli. Põhjuste kolm rühma: hooletus ja töö, tehnika, laadung.
 
 Vältida on kergem kui kustutada.
 
-Väike tuli ja vahend käes: kustuta kohe. Kõike, mis käepärast, võib kasutada: kustuti, present, tekk, padi, jope, vesi.
+Väike tuli ja vahend käes: kustuta kohe. Sobivad kustuti, present, tekk, padi, jope või vesi.
 
 Kui ei saa hakkama: uks kinni, signalisatsiooninupp, hääl. Suletud uks takistab tule levikut ja vähendab hapniku juurdepääsu.
 

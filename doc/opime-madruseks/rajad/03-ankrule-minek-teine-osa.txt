@@ -1,6 +1,6 @@
 Õpime madruseks. Rada kolm. Ankrule minek, teine osa.
 
-Ankur on vees. Nüüd tuleb teada, kuidas kett käitub, kas ankur peab ja kas laev on õiges kohas. Sellel rajal õpid ketiraportid, ankrutuled ja ankrukera ning ankrukoha kontrolli.
+Ankur on vees. Nüüd tuleb teada, kuidas kett käitub, kas ankur peab ja kas laev on õiges kohas.
 
 Soojendus.
 
@@ -66,7 +66,7 @@ Raport kõlab näiteks nii. The anchor position is bearing one-five-zero degrees
 
 Kontrolli korratakse kindla aja tagant. Check the anchor position every ten minutes. Kontrollige ankrukohta iga kümne minuti järel!
 
-Küsimus. Laev on ankrus. Millised kaks käsku annavad teistele märku, et laev seisab ankrus? [long pause] Vastus. Lülitage sisse ankrutuled! Ja: Tõstke ankrukera!
+Küsimus. Laev on ankrus. Millised kaks käsku annad tulede ja kera kohta? [long pause] Vastus. Lülitage sisse ankrutuled! Ja: Tõstke ankrukera!
 
 [pause]
 
@@ -94,6 +94,6 @@ Kuidas kett vaatab, küsib seisundit: lõtv, pingul või läheb pingule.
 
 Ankru kohta küsitakse, kas ankrud peavad. Laeva kohta, kas laev on positsioonil.
 
-Ankrus laev näitab end ankrutulede ja ankrukeraga ning ankrukohta kontrollitakse peilungi järgi kindla aja tagant.
+Ankrus laeval on ankrutuled ja ankrukera. Ankrukohta kontrollitakse peilungi järgi kindla aja tagant.
 
 Järgmisel rajal tõstame ankru üles ja lahkume ankrukohast.

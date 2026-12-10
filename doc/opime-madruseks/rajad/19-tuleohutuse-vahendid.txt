@@ -1,10 +1,10 @@
 Õpime madruseks. Rada üheksateist. Tuleohutuse vahendid ja tuletõrjevarustus.
 
-Tuleohutus on laevale sisse ehitatud. Sellel rajal õpid neli laevaehituslikku vahendit ja seitse tuletõrjevahendit, mida leiad igal laeval.
+Sellel rajal õpid neli laevaehituslikku tuleohutuse vahendit ja seitse tuletõrjevahendit.
 
 Soojendus.
 
-Küsimus. Millise kustutiga kustutad voolu all olevat elektrimootorit? [long pause] Vastus. Pulberkustuti või süsihappegaasikustutiga.
+Küsimus. Millise kustutiga kustutad voolu all olevat elektrimootorit? [long pause] Vastus. Pulber- või süsihappegaasikustutiga.
 
 Küsimus. Miks ei saa laevas kasutada lõputult vett? [long pause] Vastus. Laev võib kaotada püstuvuse ja ümber minna.
 
@@ -30,11 +30,9 @@ Esimene tuletõrjevahend on tuletõrjevoolik joatoruga.
 
 Ruumides on vooliku pikkus kümme kuni kakskümmend meetrit. Masinaruumis kuni viisteist meetrit. Tekil kuni kakskümmend meetrit. Eriti laiadel laevadel kuni kakskümmend viis meetrit.
 
-Pikkuse põhimõte on lihtne: igasse laeva punkti peab saama vett anda kahest voolikust.
+Pikkuse põhimõte: igasse laeva punkti peab saama vett anda kahest voolikust.
 
 Joatoru otsikute läbimõõt võib olla kaksteist, kuusteist või üheksateist millimeetrit. Joatorud peavad olema kombineeritud: nad annavad nii pihustatud kui ka kompaktse veejoa.
-
-Raamatu fotodel on joatoru, tuletõrjevoolik joatoruga ja tuletõrjuja kuumuskindel riietus.
 
 Küsimus. Mis põhimõte määrab voolikute pikkuse? [long pause] Vastus. Igasse laeva punkti peab saama vett anda kahest voolikust.
 
@@ -58,11 +56,13 @@ Seitsmendaks rahvusvaheline kaldaühendus koos rõngastihendi, nelja poldi ja mu
 
 Tuletõrjevahendid värvitakse punaseks. Nende hulga laevas määravad klassifikatsiooniühingu eeskirjad.
 
-Mälukonks: voolik, kustuti, ämber, liivakast, käsiriistad, vilt, kaldaühendus. Seitse vahendit vee juurest kuni kaldani.
+Jäta meelde: voolik, kustuti, ämber, liivakast, käsiriistad, vilt, kaldaühendus.
 
 Küsimus. Mis värvi on tuletõrjevahendid ja kes määrab nende hulga? [long pause] Vastus. Punased. Hulga määravad klassifikatsiooniühingu eeskirjad.
 
 Küsimus. Kui suur on tulekindel vilt või present? [long pause] Vastus. Poolteist korda poolteist meetrit.
+
+Küsimus. Nimeta seitse tuletõrjevahendit. Peata mängija, kui vajad aega. [long pause] Vastus. Voolik, kustuti, ämber, liivakast, käsiriistad, tulekindel vilt ja kaldaühendus.
 
 [pause]
 
@@ -71,8 +71,6 @@ Kokkuvõte.
 Laeva tuleohutus tugineb neljale asjale: tulekindlad vaheseinad, kuus tuletõrjesüsteemi, andurid ja varustus.
 
 Voolikud on nii pikad, et igasse punkti jõuab vesi kahest voolikust. Masinaruumis kuni viisteist meetrit, eriti laial laeval kuni kakskümmend viis.
-
-Joatoru annab pihustatud ja kompaktse joa, otsikud on kaksteist, kuusteist ja üheksateist millimeetrit.
 
 Kõik tuletõrjevahendid on punased.
 

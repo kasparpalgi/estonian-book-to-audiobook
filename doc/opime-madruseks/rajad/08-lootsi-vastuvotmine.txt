@@ -1,10 +1,10 @@
 Õpime madruseks. Rada kaheksa. Lootsi vastuvõtmine.
 
-Loots tuleb laevale lootsikaatrilt ja ronib mööda lootsitreppi. Kui trepp või koht tekil on halvasti ette valmistatud, võib juhtuda õnnetus. Sellel rajal õpid, kes nõuded kehtestab, kuhu trepp pannakse ja mida teeb madrus.
+Loots tuleb laevale lootsikaatrilt ja ronib mööda lootsitreppi. Kui trepp või koht tekil on halvasti ette valmistatud, võib juhtuda õnnetus.
 
 Soojendus.
 
-Küsimus. Mis on viskeliin inglise keeles? [long pause] Vastus. Heaving line. Täna kuuled, milleks seda lootsi juures vaja on.
+Küsimus. Mis on viskeliin inglise keeles? [long pause] Vastus. Heaving line.
 
 [pause]
 
@@ -26,9 +26,9 @@ Teiseks: koht.
 
 Vahitüürimees ütleb madrustele, millisele pardale tuleb lootsitrepp panna.
 
-Enne kui edasi räägin, arva: miks on lootsitrepi koht laeva keskosas? [long pause] Vastus. Sest seal on parras vertikaalne. Siis on lihtsam mööda treppi ronida ja lootsikaatril ohutum manööverdada.
+Arva: miks on lootsitrepi koht laeva keskosas? [long pause] Vastus. Sest seal on parras vertikaalne. Siis on lihtsam mööda treppi ronida ja lootsikaatril ohutum manööverdada.
 
-Need on kindlad märgistatud kohad. Lootsitreppi nimetatakse ka valltrepiks ja tormiredeliks.
+Trepi koht on pardal kindlalt märgistatud. Lootsitreppi nimetatakse ka valltrepiks ja tormiredeliks.
 
 [pause]
 
@@ -57,6 +57,8 @@ Madrus peab olema valmis lootsi aitama kahel juhul: kui loots tahab portfelli ü
 Lootsi lahkumine laevalt käib samade nõuete järgi.
 
 Küsimus. Kujuta ette: on öö ja lootsikaater läheneb. Mida kontrollid valgustuse juures? [long pause] Vastus. Et valgus paistaks nii trepile kui ka kaatrile parda taga.
+
+Küsimus. Millal peab madrus lootsi aitama? [long pause] Vastus. Kui loots tahab portfelli üles anda või kui loots kukub vette.
 
 Küsimus. Milleks on vahitüürimehel raadiosaatja? [long pause] Vastus. Et anda roolikambrisse infot, kui lootsi vastuvõtmisel või laskumisel tekib probleeme.
 

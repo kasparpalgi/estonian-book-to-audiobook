@@ -20,7 +20,7 @@ Tavaline astmelaud on nelikümmend sentimeetrit pikk.
 
 Altpoolt viies aste peab aga olema sada kaheksakümmend sentimeetrit pikk. Ülalpool pikad astmed korduvad: vähemalt iga kaheksas aste on pikk.
 
-Enne kui edasi räägin, arva: milleks on pikad astmed? [long pause] Vastus. Et trepp ei läheks keerdu.
+Arva: milleks on pikad astmed? [long pause] Vastus. Et trepp ei läheks keerdu.
 
 Trepi külgedel on veel käsitrossid, kakskümmend kaheksa millimeetrit. Need kinnitatakse tugivarraste külge, või kui tugivardaid ei ole, siis laeva külge. Need trossid lastakse parda taha siis, kui loots seda nõuab.
 
@@ -32,13 +32,11 @@ Küsimus. Kui suur on astmete vahe ja tavalise astme pikkus? [long pause] Vastus
 
 Teine osa: joonis madala parda jaoks, kuni üheksa meetrit.
 
-Raamatu joonisel on inglise sildid. Siin on nende sisu eesti keeles.
-
 Tugivardad on vähemalt kolmkümmend kaks millimeetrit jämedad, ulatuvad sada kakskümmend sentimeetrit üle umbreelingu ja nende vahe on seitsekümmend kuni kaheksakümmend sentimeetrit.
 
-Käsitrossid on ilma sõlmedeta, vähemalt kakskümmend kaheksa millimeetrit jämedad. Neid pannakse siis, kui loots nõuab.
+Käsitrossid on ilma sõlmedeta.
 
-Pikk aste on vähemalt sada kaheksakümmend sentimeetrit. Viies aste peab olema pikk aste. Kahe pika astme vahel on kõige rohkem kaheksa astet.
+Ka joonisel on viies aste pikk. Tekstis on pikk vähemalt iga kaheksas aste, joonisel on kahe pika astme vahel kuni kaheksa astet.
 
 Trepi külgtrossid, mis käivad läbi astmete aukude, on joonisel vähemalt kaheksateist millimeetrit. Raamatu tekstis on need kakskümmend millimeetrit.
 
@@ -52,16 +50,18 @@ Küsimus. Kui kõrgele umbreelingust ulatuvad tugivardad? [long pause] Vastus. S
 
 [pause]
 
-Mälukonks: viis, kaheksa, sada kaheksakümmend. Viies aste on pikk, siis vähemalt iga kaheksas. Pikk aste on sada kaheksakümmend sentimeetrit.
+Kokkuvõte. Lõpeta laused valjusti.
 
-Kokkuvõte.
+Astmete vahe on... [long pause] kolmkümmend üks sentimeetrit.
 
-Lootsitrepp seotakse neljast taimkiust trossist, astmed pentseldatakse trosside vahele.
+Tavaline aste on... [long pause] nelikümmend sentimeetrit pikk.
 
-Astmed on nelikümmend sentimeetrit pikad ja kolmkümmend üks sentimeetrit üksteisest.
+Altpoolt viies aste on... [long pause] sada kaheksakümmend sentimeetrit pikk.
 
-Pikad astmed hoiavad treppi keerdu minemast: altpoolt viies, siis vähemalt iga kaheksas.
+Ülalpool on pikk vähemalt... [long pause] iga kaheksas aste.
 
-Käsitrossid on sõlmedeta ja lastakse alla lootsi soovil. Trepp toetub alati laeva sirgele küljele.
+Pikki astmeid on vaja selleks, et trepp ei läheks... [long pause] keerdu.
+
+Trepil on neli taimkiust trossi. Käsitrossid on sõlmedeta ja lastakse alla lootsi soovil. Trepp toetub alati laeva sirgele küljele.
 
 Järgmisel rajal: kuidas lootsitrepp üle umbreelingu paigaldatakse ja mis on kõrge parda puhul teisiti.

@@ -1,6 +1,6 @@
 Õpime madruseks. Rada kakskümmend seitse. Suur kordamine, teine osa.
 
-See kordamine keskendub tulele, kustutitele ja hädasignaalidele, aga vahele tuleb ka vanu teemasid. Vasta valjusti ja ära kiirusta. Peata mängija, kui vajad aega.
+See kordamine keskendub tulele, kustutitele ja hädasignaalidele, aga vahele tuleb ka vanu teemasid. Vasta valjusti.
 
 [pause]
 
@@ -8,13 +8,15 @@ Küsimus. Avastad tule, mis on liiga suur, et ise kustutada. Mida teed? [long pa
 
 Küsimus. Mida teeb vahitüürimees, kui saab teate tulekahjust? [long pause] Vastus. Kuulutab välja üldise hädaohu häire ja teatab laevaperele, kus tulekolle asub.
 
-Küsimus. Ütle klass. Paber. [long pause] Aa. [short pause] Bensiin. [long pause] Bee. [short pause] Propaan. [long pause] Tsee. [short pause] Alumiinium. [long pause] Dee. [short pause] Toiduõli. [long pause] Eff.
+Küsimus. Ütle klass. Alumiinium. [long pause] Dee. [short pause] Paber. [long pause] Aa. [short pause] Toiduõli. [long pause] Eff. [short pause] Propaan. [long pause] Tsee. [short pause] Bensiin. [long pause] Bee.
 
-Küsimus. Põleb voolu all olev elektrimootor. Millise kustutiga kustutad? [long pause] Vastus. Pulberkustuti või süsihappegaasikustutiga. Vahtkustutit ei tohi kasutada.
+Küsimus. Nimeta kustuti kasutamise kolm sammu. [long pause] Vastus. Eemalda kaitsesplint, suuna otsik põlemiskoldesse, vajuta päästikule.
+
+Küsimus. Põleb voolu all olev elektrimootor. Millise kustutiga kustutad? [long pause] Vastus. Pulber- või süsihappegaasikustutiga. Vahtkustutit ei tohi kasutada.
 
 Küsimus. Kambüüsis süttis pannil rasv. Mida teed? [long pause] Vastus. Kasutan rasvakustutit ja jätkan kustutamist ka pärast leegi kustumist, et rasv jahtuks.
 
-Küsimus. Nimeta masinaruumi tulekahju sammud. [long pause] Vastus. Masinaruum hermetiseeritakse, kõik lahkuvad, ruum täidetakse süsihappegaasiga. Kui tuli loetakse kustunuks, kontrollib olukorda hingamisaparaadiga mehaanik.
+Küsimus. Nimeta masinaruumi tulekahju sammud. [long pause] Vastus. Kõik lahkuvad, masinaruum hermetiseeritakse ja täidetakse süsihappegaasiga. Kui tuli loetakse kustunuks, kontrollib olukorda hingamisaparaadiga mehaanik.
 
 [pause]
 
@@ -22,7 +24,7 @@ Küsimus. Miks ei saa laevas tuld kustutada lõputu veehulgaga? [long pause] Vas
 
 Küsimus. Kui kaugelt kustutab pulberkustuti ja kui kaugelt süsihappegaasikustuti? [long pause] Vastus. Pulber neljalt kuni viielt meetrilt, süsihappegaas umbes seitsmekümnelt sentimeetrilt.
 
-Küsimus. Mis on süsihappegaasikustuti puudus ja ohud? [long pause] Vastus. Järelmõju puudub, seega võib tuli uuesti süttida. Külm gaas võib tekitada külmakahjustusi ja kinnises ruumis väheneb hapnik.
+Küsimus. Mis on süsihappegaasikustuti puudus ja millised on selle ohud? [long pause] Vastus. Järelmõju puudub, seega võib tuli uuesti süttida. Külm gaas võib tekitada külmakahjustusi ja kinnises ruumis väheneb hapnik.
 
 Küsimus. Kui tihti tuleb pulber- ja süsihappegaasikustutit kontrollida? [long pause] Vastus. Iga kahe aasta järel.
 
@@ -36,13 +38,17 @@ Küsimus. Mitmes aste altpoolt on lootsitrepil pikk ja kui pikk see on? [long pa
 
 Küsimus. Mis signaal on üldine hädaoht? [long pause] Vastus. Seitse või rohkem lühikest ja üks pikk signaal.
 
+Tunne signaal ära. Pikk, pikk, pikk. [long pause] Inimene üle parda. [short pause] Lühike, lühike, lühike, pikk, pikk, pikk, lühike, lühike, lühike. [long pause] Hädasignaal ess-oo-ess.
+
 Küsimus. Mis on tsemendi ja liiva suhe betoonikastis ja kui paks peab betoon olema? [long pause] Vastus. Üks kahele või üks kolmele. Paksus vähemalt kolmkümmend sentimeetrit.
 
 Küsimus. Kuidas antakse hädasignaal raadiotelefonis ja kuidas morses? [long pause] Vastus. Raadiotelefonis Mayday. Morses ess-oo-ess: kolm lühikest, kolm pikka, kolm lühikest.
 
 Küsimus. Raadio ei tööta. Nimeta kuus rühma, kuidas abi kutsuda. [long pause] Vastus. Heli, tuli ja suits, lipud ja kujundid, käed, avariiraadiopoi ja värvilaik vees.
 
-Küsimus. Mis tähendab enn-tsee mastis? [long pause] Vastus. See on hädasignaal rahvusvaheliste lippudega.
+Küsimus. Mida tähendab lipusignaal enn-tsee mastis? [long pause] Vastus. See on hädasignaal rahvusvaheliste lippudega.
+
+Küsimus. Nimeta avariivarustuse kuus rühma. [long pause] Vastus. Plaastrid, puit, kattematerjal, kinnitusvahendid, tsement ja värv ning tööriistad.
 
 Küsimus. Kes tohib kasutada individuaalset hingamisaparaati? [long pause] Vastus. Ainult see, kes on saanud õppetreeningkeskuses väljaõppe ja kellel on tunnistus.
 
@@ -52,4 +58,4 @@ Küsimus. Mis on tuleohutuse põhimõte? [long pause] Vastus. Tulekahju on kerge
 
 [pause]
 
-Sa oled nüüd läbinud kogu sisu. Viimasel rajal teeme käsklused läbi vastupidi: eesti keelest inglise keelde.
+Viimasel rajal teeme käsklused läbi vastupidi: eesti keelest inglise keelde.

@@ -69,3 +69,45 @@ context after the first draft. Original request:
 _GitHub issue #4 — end the commit subject with `(#4)`._
 
 _From Kanban card `7c9193c9-268a-42ef-a38d-a48ad564ad1d`, moved to the agent list._
+
+## Results
+
+**Summary** — "Review of draft 1" was empty, so the run started at step 1. The course got two independent Opus
+reviews, and the fixes from both are applied. It is now 29 tracks and 98,238 characters (was 101,632).
+- **Review 1** (fresh Opus reviewer): 24 must-fix, 24 should-fix, 8 could-improve, a coverage matrix and 5 ideas.
+  An Opus subagent applied all of it, plus corrections from the lead check.
+- **Review 2** (second fresh Opus reviewer, changed tracks only): 1 must-fix and 21 should-fix. All applied.
+- **Errors fixed, the ones that matter most:**
+  - Engine-room fire was drilled as "seal, then everyone out". It is now *välja, kinni, gaas, kontroll*.
+  - "Check always means braking" was false (*Check the anchor position*).
+  - *Poller* is now *pollar*, *tsilinder* (a top hat) is gone, and so is *mälukonks* (now *Jäta meelde*).
+  - "Use anything at hand" on a fire, and foam next to electronics, were not in the book.
+  - Text and figure disagree on the pilot ladder's long steps and on 15 mm holes for 32 mm stanchions. Both values are given.
+- **New teaching:**
+  - summaries you finish aloud (`09`, `12`, `16`, `20`)
+  - one watch told as a story (`26`)
+  - alarms recognised by rhythm (`12`, `27`)
+  - the cabin routine as a step-by-step chain (`13`)
+  - commands that were heard only once now return in the drills (`07`, `28`)
+
+**Files changed**
+- Modified: all 29 files in `doc/opime-madruseks/rajad/`, `doc/opime-madruseks/README.md`
+- Renamed: this file. No track was added or renamed, so the README track table is unchanged.
+
+**Verification**
+- `check_tracks.py`: 29 files, 0 failing. Longest track `26` (4,994 characters), most tags `07` (39).
+- Lead check: every changed track read in full against `tekst.md`, before review 2's fixes. Those 22 replacements
+  were then checked one by one.
+- Script check against draft 1: no track has fewer answer pauses, and no English command is gone.
+- Every "Järgmisel rajal" teaser and the course map in `00` match the files.
+- No app code changed, so `npm test` and the build were not run.
+
+**Deviations**
+- **98,238 characters, not about 90,000.** Review 1 measured about 95,000 as the floor without cutting key facts,
+  questions or drills. The new exercises add about 4,000 and were kept, because they teach the most.
+- Cut although the book has them: IFEX pressures, valve time and drop sizes, and most bilge and sewage flange
+  dimensions. No question asked for them, and they are still in `tekst.md`.
+- **No audio was generated.** Pause length, the English accent and the unfinished sentences need a listen.
+  README says to generate `00`, `07` and `20` first.
+- Pages 111 and 117–118 are still missing (issue #3). Adding them renumbers the tracks.
+- `package.json` has no version field, so no version bump.

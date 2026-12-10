@@ -1,16 +1,16 @@
 Õpime madruseks. Rada viis. Puksiiri abi.
 
-Raamatus kannab see osa nime: käsklused pukseeritaval laeval. Töö puksiiriga käib viies sammus: kokkulepe, klüüsi valik, otsa andmine, kinnitamine ja äraandmine. Käsklusi on kakskümmend, aga paljud korduvad.
+Siin on kakskümmend käsklust. Jagame need viide rühma: kokkulepe, klüüsi valik, otsa andmine, kinnitamine ja äraandmine.
 
 Soojendus.
 
 Küsimus. Mis on inglise keeles puksiir ja puksiirots? [long pause] Vastus. Tug ja towing line.
 
-Küsimus. Mis on viskeliin ja poller inglise keeles? [long pause] Vastus. Heaving line ja bitts.
+Küsimus. Mis on viskeliin ja pollar inglise keeles? [long pause] Vastus. Heaving line ja bitts.
 
 [pause]
 
-Esimene samm: kokkulepe.
+Esimene rühm: kokkulepe.
 
 We will take two tugs. Raamatu eesti vaste: Kas võtame puksiirid?
 
@@ -20,7 +20,7 @@ Kelle ots? We use the towing lines of your vessel. Kasutame laeva puksiirotsi. W
 
 Stand by for making fast the tugs. Olla valmis puksiirotsa kinnitamiseks!
 
-Teine samm: klüüs.
+Teine rühm: klüüs.
 
 Use the centre lead. Kasutage keskmist klüüsi! Use the panama lead. Kasutage panama klüüsi!
 
@@ -28,13 +28,13 @@ Use the fairlead on port side. Kasutage vasakut klüüsi! Use the fairlead amids
 
 Use the fairlead on port bow. Kasutage vööri vasemat klüüsi! Use the fairlead on starboard quarter. Kasutage ahtri paremat klüüsi!
 
-Reegel ei muutu: port on alati vasak, starboard alati parem, ka vööris ja ahtris.
+Bow: vöör. Quarter: ahter. Port: alati vasak. Starboard: alati parem.
 
 Küsimus. Mis on eesti keeles port bow ja starboard quarter? [long pause] Vastus. Vasakul vööris ja paremal ahtris.
 
 [pause]
 
-Kolmas samm: otsa andmine.
+Kolmas rühm: otsa andmine.
 
 Send heaving line to the tug. Andke viskeliin puksiirile!
 
@@ -44,13 +44,13 @@ Lower towing line to the tug. Laske puksiirots alla puksiirile! Või: Lower towi
 
 Slack away towing line. Laske puksiirotsa järele!
 
-Neljas samm: kinnitamine.
+Neljas rühm: kinnitamine.
 
 Make fast the tug forward. Pange puksiirots kinni vööris! Make fast the tug on starboard quarter. Pange puksiirots kinni paremal ahtris!
 
 Make fast the forward tug alongside on port side. Kinnitage puksiirots! Vasakul! Vööris!
 
-Make fast one tug on each bow. Kinnitage puksiirots vööris, üks kummalgi pool!
+Make fast one tug on each bow. Kinnitage puksiirots vööris! On each bow tähendab: kummalgi pool vööri.
 
 Put the eyes of the towing line on bitts. Panna puksiirots pollarile!
 
@@ -60,7 +60,7 @@ Küsimus. Kuhu pannakse puksiirotsa aas? [long pause] Vastus. Pollarile. Put the
 
 [pause]
 
-Viies samm: ohutus ja äraandmine.
+Viies rühm: ohutus ja äraandmine.
 
 Keep clear of towing line. Hoidu puksiirotsa eest!
 
@@ -94,7 +94,7 @@ Kokkuvõte.
 
 Kõigepealt lepitakse kokku, kas puksiirid tõmbavad või tõukavad ja kelle otsi kasutatakse.
 
-Puksiirots käib läbi klüüsi: keskmise, panama või külje klüüsi.
+Puksiirots käib läbi klüüsi.
 
 Puksiirile antakse viskeliin ja puksiirots ning puksiirotsa aas pannakse pollarile.
 

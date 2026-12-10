@@ -1,6 +1,6 @@
 Õpime madruseks. Rada neliteist. Võitlus laeva uppumatuse eest.
 
-Raamat ütleb ise, et see on väga laialdane teema ja konspektis on kirjas ainult põhiline. Sellel rajal õpid, miks laevakere saab vigastada, kuidas vaheseinad hoiavad laeva pinnal ja mida teha veekindla ukse juures.
+Mis võib laevakere vigastada ja mis hoiab vigastatud laeva pinnal?
 
 Soojendus.
 
@@ -18,9 +18,9 @@ Plahvatused toimuvad peamiselt tankeritel, eriti siis, kui nad sõidavad ballast
 
 Kaasajal on laevade meeskonnad väga väikesed. Kõik peavad oskama kõike. Kui avamerel juhtub õnnetus ja läheduses ei ole teisi laevu, sõltub laevapere elu nende endi oskustest.
 
-Igal aastal hukkub merel keskmiselt kolmsada viiskümmend laeva. Mõni neist võib hukkuda tahtliku tegevuse tõttu, kui laevaomanik tahab saada vana laeva eest kindlustushüvitist. Kahjuks korraldatakse ka selliseid õnnetusi.
+Igal aastal hukkub merel keskmiselt kolmsada viiskümmend laeva.
 
-Küsimus. Nimeta kuus laevakere vigastuse põhjust. [long pause] Vastus. Kokkupõrge teise laevaga, madalik, veealune objekt või jää, torm, plahvatus ja vanadus.
+Küsimus. Nimeta kuus laevakere vigastuse põhjust. Peata mängija, kui vajad aega. [long pause] Vastus. Kokkupõrge teise laevaga, madalik, veealune objekt või jää, torm, plahvatus ja vanadus.
 
 Küsimus. Kus toimuvad plahvatused peamiselt? [long pause] Vastus. Tankeritel, eriti ballastis sõites.
 
@@ -36,7 +36,7 @@ Igal juhul on veekindel esimene vahesein vööris ja viimane vahesein ahtris. Ve
 
 Küsimus. Millised kaks vaheseina on igal juhul veekindlad? [long pause] Vastus. Esimene vööris ja viimane ahtris.
 
-Küsimus. Mis peab juhtuma, kui masinaruum täitub veega? [long pause] Vastus. Laev ei tohi uppuda.
+Küsimus. Masinaruum täitub veega. Kas laev tohib uppuda? [long pause] Vastus. Ei tohi. Vaheseinad on paigutatud nii, et laev jääb pinnale.
 
 [pause]
 
@@ -52,7 +52,7 @@ Küsimus. Kujuta ette: kõnnid reisilaeva pikas koridoris. Ukse juures hakkab he
 
 Neljas osa: lekk.
 
-Väiksemate korpuse vigastustega peavad meremehed ise hakkama saama. Iga madrus peab teadma, kuidas laevakorpuses leket sulgeda. Selleks on laevas olemas vahendid. Neist räägime järgmisel rajal.
+Väiksemate korpuse vigastustega peavad meremehed ise hakkama saama. Iga madrus peab teadma, kuidas laevakorpuses leket sulgeda. Selleks on laevas olemas vahendid.
 
 [pause]
 
@@ -64,6 +64,6 @@ Laeva hoiavad pinnal veekindlad vaheseinad. Vööri esimene ja ahtri viimane on 
 
 Veekindlad uksed suletakse avarii korral kaugjuhtimisega. Signaal ja punane tuli tähendavad: seisa.
 
-Väikese lekke peab madrus ise sulgema oskama.
+Väikese lekke sulgemisega peab madrus ise hakkama saama.
 
 Järgmisel rajal: avariivarustus.

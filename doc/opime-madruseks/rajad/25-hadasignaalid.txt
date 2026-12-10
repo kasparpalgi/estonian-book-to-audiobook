@@ -1,6 +1,6 @@
 Õpime madruseks. Rada kakskümmend viis. Hädasignaalid.
 
-Hädasignaalid näitavad, et neid andev laev on hädaohus ja vajab abi teistelt laevadelt või kaldalt. Sellel rajal õpid raadio hädasignaalid ja kaksteist muud viisi abi kutsuda. Rühmitame need kuude rühma, nii jäävad need paremini meelde.
+Hädasignaalid näitavad, et neid andev laev on hädaohus ja vajab abi teistelt laevadelt või kaldalt.
 
 Soojendus.
 
@@ -40,17 +40,13 @@ Raadiopoi, üks signaal. Avariiraadiopoi poolt edastatav signaal.
 
 Vesi, üks signaal. Värvilaik vees.
 
-Mälukonks: kuulen, näen tuld, näen lippu, näen käsi, raadiopoi räägib, vesi värvub. Heli kaks, tuli neli, lipud kolm ning käed, poi ja vesi igaüks üks.
-
-Värvid on lihtsad. Rakett, langevarjurakett ja säratuli on punased. Suits on oranž. Kangas on oranž musta ringiga.
-
-Raamatu fotodel on liiniheitja rakett, langevarjuga signaalrakett, säratuli, tule-suitsupoi, liiniheitja ja suitsupoi.
+Jäta meelde nii: kuulen, näen tuld, näen lippu, näen käsi, raadiopoi räägib, vesi värvub.
 
 [pause]
 
-Küsimus. Nimeta neli tule ja suitsu signaali. [long pause] Vastus. Oranž suits või tuleleegid, punane rakett, punane langevarjuga rakett ja punane säratuli.
+Küsimus. Nimeta neli tule ja suitsu signaali. Peata mängija, kui vajad aega. [long pause] Vastus. Oranž suits või tuleleegid, punane rakett, punane langevarjuga rakett ja punane säratuli.
 
-Küsimus. Milline lipusignaal on hädasignaal? [long pause] Vastus. Rahvusvaheliste lippude signaal enn-tsee mastis.
+Küsimus. Millised kaks tähte annavad lippudega hädasignaali? [long pause] Vastus. Enn-tsee, rahvusvaheliste lippude signaal mastis.
 
 Küsimus. Mis värvi peab olema ruudukujuline lipp ja kera? [long pause] Vastus. Värv ei ole tähtis. Tähtis on kuju: ruudukujuline lipp ja selle all või peal kera.
 
@@ -62,7 +58,7 @@ Küsimus. Kas hädasignaali võib anda harjutuseks või tervituseks? [long pause
 
 Kokkuvõte.
 
-Hädasignaal tähendab: oleme hädaohus ja vajame abi. Muuks otstarbeks neid ei kasutata.
+Hädasignaal tähendab: oleme hädaohus ja vajame abi.
 
 Raadios: morses ess-oo-ess, raadiotelefonis Mayday.
 

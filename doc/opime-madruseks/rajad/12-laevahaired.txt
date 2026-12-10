@@ -1,6 +1,6 @@
 Õpime madruseks. Rada kaksteist. Laevahäired ja häirete plaan.
 
-See on üks kõige tähtsamaid radu. Kõik laevapere liikmed peavad alati teadma häirete signaale. Sellel rajal õpid kolm häiret, laevahäirete plaani, õppuste sageduse ja selle, kus plaanid laeval asuvad.
+Kõik laevapere liikmed peavad alati teadma häirete signaale.
 
 Soojendus.
 
@@ -20,6 +20,8 @@ Küsimus. Kujuta ette: kell on kolm öösel ja kõlab seitse lühikest ja üks p
 
 Küsimus. Kõlab kolm pikka signaali. Mis häire see on ja mis järgneb? [long pause] Vastus. Inimene üle parda. Järgneb täpsustav käsklus laeva raadiovõrgu kaudu.
 
+Nüüd tunne signaal ära rütmi järgi. Lühike, lühike, lühike, lühike, lühike, lühike, lühike, pikk. [long pause] Üldine hädaoht. [short pause] Pikk, pikk, pikk. [long pause] Inimene üle parda.
+
 Küsimus. Kuidas kuulutatakse välja laeva mahajätmine? [long pause] Vastus. Laeva raadiovõrgu kaudu.
 
 [pause]
@@ -30,9 +32,9 @@ Plaani järgi korraldatakse laevapere võitlust tulekahju või laeva vigastusteg
 
 Laevahäirete plaan peab olema kõigil laevadel kogumahutavusega viissada ja rohkem. Eestis kehtiva korra järgi peab väiksemal laeval plaan olema siis, kui laevapere liikmeid on seitse või rohkem. Ja reisilaevadel alati.
 
-Plaani koostab vanemtüürimees. Plaanis on igale laevapere liikmele jaotatud kohustused iga häire korral. Seal on ka päästevahendite numbrid, kuhu laevapere ja reisijad peavad minema, kui juhtub kõige halvem: lahkumine uppuvalt laevalt.
+Plaani koostab vanemtüürimees. Plaanis on igale laevapere liikmele jaotatud kohustused iga häire korral. Seal on ka päästevahendite numbrid, kuhu laevapere ja reisijad peavad minema, kui uppuvalt laevalt tuleb lahkuda.
 
-Plaan sõltub laevapere suurusest ja laeva konstruktsioonist. Seepärast on see igas laevas erinev. Ainult ühetüübilistel laevadel võivad plaanid olla enam-vähem sarnased, olenevalt vanemtüürimehe oskustest.
+Plaan sõltub laevapere suurusest ja laeva konstruktsioonist. Seepärast on see igas laevas erinev.
 
 Küsimus. Laeva kogumahutavus on alla viiesaja ja laevapere on kaheksa inimest. Kas laevahäirete plaan on vajalik? [long pause] Vastus. Jah. Eesti korra järgi on see vajalik, kui laevapere liikmeid on seitse või rohkem.
 
@@ -42,9 +44,9 @@ Kolmas osa: instruktsioonid, plaanid ja õppused.
 
 Häirete plaanile lisaks peab olema instruktsioonide kogumik. Selles on täpsed juhised päästevahendite kasutamiseks, võitluseks tulekahjuga, laeva uppumatuse tagamiseks, uppuja päästmiseks ning ohutuse- ja tulekaitseplaanid.
 
-Ohutuse- ja tulekaitseplaanid peavad olema laeva töökeeles ja inglise keeles.
+Vanemtüürimees korraldab häirete plaani alusel tuletõrjeõppusi ja laeva mahajätmise õppusi üks kord kuus. Reisilaevadel iga nädal.
 
-Vanemtüürimees korraldab plaani alusel tuletõrjeõppusi ja laeva mahajätmise õppusi üks kord kuus. Reisilaevadel iga nädal.
+Ohutuse- ja tulekaitseplaanid peavad olema laeva töökeeles ja inglise keeles.
 
 Küsimus. Kui tihti tehakse õppusi tavaliselt ja kui tihti reisilaeval? [long pause] Vastus. Üldiselt üks kord kuus, reisilaeval iga nädal.
 
@@ -56,7 +58,7 @@ Häirete plaan ning ohutuse- ja tulekaitseplaanid pannakse välja kohta, kus kõ
 
 Ohutuse- ja tulekaitseplaan, inglise keeles Fire plan, on ka mõlema parda landgangi juures punases veekindlas pinalis. See on kalda päästeteenistuse töötajatele, et nad oskaksid tulekahju või muu õnnetuse korral laeval orienteeruda.
 
-Laevapere liikmel võib olla kajutis väljavõte plaanist oma kohustustega. Soovitav on panna see koi kohale. Siis saab seda enne uinumist lugeda.
+Laevapere liikmel võib olla kajutis väljavõte plaanist oma kohustustega. Soovitav on panna see koi kohale.
 
 Reisilaevadel on reisijate kajutites evakuatsioonitee skeem ja päästevahendi number, kuhu minna, kui antakse korraldus laevalt lahkuda.
 
@@ -64,14 +66,18 @@ Küsimus. Kellele on mõeldud punane pinal landgangi juures? [long pause] Vastus
 
 [pause]
 
-Kokkuvõte.
+Kokkuvõte. Lõpeta laused valjusti.
 
-Seitse lühikest ja üks pikk on üldine hädaoht. Kolm pikka on inimene üle parda. Laeva mahajätmine tuleb raadiovõrgu kaudu.
+Seitse või rohkem lühikest ja üks pikk signaal on... [long pause] üldine hädaoht.
 
-Laevahäirete plaan on kohustuslik alates kogumahutavusest viissada, Eestis ka väiksemal laeval, kus on seitse või rohkem inimest, ja igal reisilaeval.
+Kolm pikka signaali on... [long pause] inimene üle parda.
 
-Plaani teeb vanemtüürimees ja õppused on kord kuus, reisilaeval kord nädalas.
+Laeva mahajätmine kuulutatakse välja... [long pause] laeva raadiovõrgu kaudu.
 
-Tuleplaan on landgangi juures punases pinalis kalda päästjate jaoks.
+Laevahäirete plaani koostab... [long pause] vanemtüürimees.
+
+Õppused on üks kord kuus, reisilaeval... [long pause] iga nädal.
+
+Plaan on kohustuslik alates kogumahutavusest viissada, Eestis ka väiksemal laeval, kus on seitse või rohkem laevapere liiget, ja igal reisilaeval. Kalda päästjatele on ohutuse- ja tulekaitseplaan landgangi juures punases pinalis.
 
 Järgmisel rajal: mida teed, kui kuuled häire signaali.

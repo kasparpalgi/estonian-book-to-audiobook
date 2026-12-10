@@ -1,6 +1,6 @@
 Õpime madruseks. Rada kakskümmend kaheksa. Käsklused eesti keelest inglise keelde.
 
-See on kursuse viimane harjutus. Seni kuulsid käsku inglise keeles ja ütlesid eesti keeles. Nüüd vastupidi: kuuled eesti käsku ja ütled selle inglise keeles. See on raskem, sest pead sõnad ise üles leidma. Ütle valjusti.
+Seni kuulsid käsku inglise keeles ja ütlesid eesti keeles. Nüüd vastupidi: kuuled eesti käsku ja ütled selle valjusti inglise keeles.
 
 [pause]
 
@@ -20,11 +20,17 @@ Kuhu kett vaatab? [long pause] How is the cable leading?
 
 Kas ankrud peavad? [long pause] Are the anchors holding?
 
+Lülitage sisse ankrutuled! [long pause] Switch on the anchor lights.
+
 Tõstke ankrukera! [long pause] Hoist the anchor ball.
+
+Jaah, laev on positsioonil. [long pause] Yes, she is brought up in position.
 
 [pause]
 
 Ankrult lahkumine.
+
+Kui palju ketti on vees? [long pause] How much cable is out?
 
 Valmis olla ankru hiivamiseks! [long pause] Stand by for heaving up.
 
@@ -46,6 +52,8 @@ Panna puksiirots pollarile! [long pause] Put the eyes of the towing line on bitt
 
 Hoidu puksiirotsa eest! [long pause] Keep clear of towing line.
 
+Puksiirots on kinni. [long pause] The tug is fast.
+
 Anda ära puksiirots! [long pause] Let go the tug.
 
 Puksiirots purunes. [long pause] Towing line is broken.
@@ -57,6 +65,10 @@ Sildumine.
 Valmistuda sildumiseks! [long pause] Stand by mooring!
 
 Anda vööriots! [long pause] Give on shore the headrope!
+
+Kinnitada! [long pause] Make fast!
+
+Järgi lasta! [long pause] Slack away! Või: Slacken!
 
 Pidurdada ahtriots! [long pause] Check your sternrope!
 
@@ -72,8 +84,8 @@ Pingutada! [long pause] Haul fast!
 
 Kokkuvõte.
 
-Kolm sõna kannavad suurt osa käskudest: let go, check ja slack. Let go laseb ankru vette või annab otsa ära, check pidurdab, slack laseb järgi.
+Jäta meelde kolm sõna. Let go laseb ankru vette või annab otsa ära. Check pidurdab ketti või otsa. Slack laseb järgi.
 
-Port on vasak, starboard on parem, vöör on bow, ahter on stern.
+Port: vasak. Starboard: parem. Bow: vöör. Stern: ahter.
 
 Kursus on läbi. Kuula kordamisrajad uuesti päeva, kolme päeva ja nädala pärast. Korda seda harjutust, kuni iga käsk tuleb ilma mõtlemata.

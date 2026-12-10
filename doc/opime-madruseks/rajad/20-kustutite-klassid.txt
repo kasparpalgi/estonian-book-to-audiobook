@@ -1,6 +1,6 @@
 Õpime madruseks. Rada kakskümmend. Tulekustutite klassid.
 
-Tulekustutid liigitatakse klasside ja kustutusaine järgi. Kui tead klassi, tead, millist tuld kustuti kustutab. Sellel rajal õpid viis klassi, mitme klassi kustutid, elektriseadmete reegli ja kustuti kasutamise kolm sammu.
+Tulekustutid liigitatakse klasside ja kustutusaine järgi. Kui tead klassi, tead, millist tuld kustuti kustutab.
 
 Soojendus.
 
@@ -8,33 +8,33 @@ Küsimus. Mis on tuletõrjevooliku pikkuse põhimõte? [long pause] Vastus. Igas
 
 [pause]
 
-Esimene osa: viis klassi. Igal klassil on mälukonks.
+Esimene osa: viis klassi.
 
-Aa-klass: asjad. Tahked ained, peamiselt orgaanilise päritoluga, mis põledes hõõguvad. Näiteks puit, paber, tekstiil ja põlevad kiudained.
+Aa-klass: tahked ained, peamiselt orgaanilise päritoluga, mis põledes hõõguvad. Näiteks puit, paber, tekstiil ja põlevad kiudained.
 
-Bee-klass: bensiin ja muud vedelikud. Põlevvedelikud ja tahked sulavad ained. Näiteks õli, bensiin, lahustid, vaigud, liim, rasvad ja enamik plaste.
+Bee-klass: põlevvedelikud ja tahked sulavad ained. Näiteks õli, bensiin, lahustid, vaigud, liim, rasvad ja enamik plaste.
 
-Tsee-klass: tsilinder ehk gaasiballoon. Gaasid. Näiteks maagaas, atsetüleen, propaan ja vesinik.
+Tsee-klass: gaasid. Näiteks maagaas, atsetüleen, propaan ja vesinik.
 
-Dee-klass: duralumiinium ehk metallid. Näiteks alumiinium ja magneesium.
+Dee-klass: metallid. Näiteks alumiinium ja magneesium.
 
-Eff-klass: fritüür. Toiduõlid ja rasvad. Eff-klassi kustutiga saab kustutada ka neid materjale, mida kustutavad aa- ja bee-klassi kustutid.
+Eff-klass: toiduõlid ja rasvad. Eff-klassi kustutiga saab kustutada ka neid materjale, mida kustutavad aa- ja bee-klassi kustutid.
 
-Korda konksud: asjad, bensiin, tsilinder, duralumiinium, fritüür.
+Jäta meelde nii. Aa on tahke, bee on vedel, tsee on gaas, nagu jää, vesi ja aur. Dee nagu duralumiinium. Eff nagu fritüür.
 
 [pause]
 
 Harjutus. Ütle klass.
 
+Põleb propaan. [long pause] Tsee-klass.
+
 Põleb paberikast. [long pause] Aa-klass.
+
+Kambüüsis põleb pannil toiduõli. [long pause] Eff-klass.
 
 Põleb lahusti. [long pause] Bee-klass.
 
-Põleb propaan. [long pause] Tsee-klass.
-
 Põleb magneesium. [long pause] Dee-klass.
-
-Kambüüsis põleb pannil toiduõli. [long pause] Eff-klass.
 
 Põleb plastik. [long pause] Bee-klass. Enamik plaste kuulub bee-klassi.
 
@@ -50,9 +50,7 @@ Küsimus. Kustuti sildil on aa-bee-tsee. Milliseid põlenguid sellega kustutad? 
 
 Kolmas osa: elektriseadmed.
 
-Elektriseadmeid pingega kuni tuhat volti, see tähendab kõiki laevas ja kodus kasutatavaid, võib kustutada ainult sellise kustutiga, mille etiketil on see kirja pandud.
-
-Küsimus. Kuidas tead, kas kustutiga tohib kustutada elektriseadet? [long pause] Vastus. See peab olema kirjas kustuti etiketil.
+Arva: kust saad teada, kas kustutiga tohib kustutada elektriseadet? [long pause] Vastus. Kustuti etiketilt. Elektriseadmeid pingega kuni tuhat volti, see tähendab kõiki laevas ja kodus kasutatavaid, võib kustutada ainult sellise kustutiga, mille etiketil on see kirja pandud.
 
 [pause]
 
@@ -60,20 +58,26 @@ Neljas osa: kustuti silt.
 
 Raamatus on foto pulberkustutist. Selle sildil on kolm sammu. Üks: eemalda kaitsesplint. Kaks: suuna otsik põlemiskoldesse. Kolm: vajuta päästikule. Sildil on klassid aa, bee ja tsee.
 
-Mälukonks: splint, suund, päästik.
+Jäta meelde: splint, suund, päästik.
 
 Küsimus. Nimeta kustuti kasutamise kolm sammu. [long pause] Vastus. Eemalda kaitsesplint, suuna otsik koldesse, vajuta päästikule.
 
 [pause]
 
-Kokkuvõte.
+Kokkuvõte. Lõpeta laused valjusti.
 
-Aa on tahked hõõguvad ained, bee vedelikud ja sulavad ained, tsee gaasid, dee metallid ja eff toiduõlid ning rasvad.
+Aa-klass on... [long pause] tahked hõõguvad ained.
 
-Mitme klassi märk tähendab, et üks kustuti sobib mitmele tulele. Kõige levinumad on just sellised.
+Bee-klass on... [long pause] vedelikud ja sulavad ained.
 
-Elektriseadet kuni tuhande voldini kustutad ainult kustutiga, mille etiketil see on lubatud.
+Tsee-klass on... [long pause] gaasid.
 
-Kustuti kasutamine: splint välja, otsik koldesse, päästikule.
+Dee-klass on... [long pause] metallid.
+
+Eff-klass on... [long pause] toiduõlid ja rasvad.
+
+Kustutamine: splint välja, otsik koldesse ja... [long pause] vajutus päästikule.
+
+Elektriseadet kuni tuhande voldini kustutad ainult kustutiga, mille etiketil see on lubatud. Kõige levinumad on mitme klassi kustutid.
 
 Järgmisel rajal: pulberkustuti ja vahtkustuti.

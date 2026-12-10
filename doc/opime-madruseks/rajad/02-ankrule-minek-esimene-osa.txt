@@ -1,6 +1,6 @@
 Õpime madruseks. Rada kaks. Ankrule minek, esimene osa.
 
-Ankrukäsklused on raamatus võetud IMO resolutsioonist aa üheksasada kaheksateist kakskümmend kaks, mille nimi on IMO standardsed merealased käsklused. Sellel rajal valmistame ankru ette, laseme selle vette ja juhime ketti. Iga käsklust kuuled kõigepealt olukorras, siis harjutad.
+Ankrukäsklused on raamatus võetud IMO standardsetest merealastest käsklustest. Iga käsklust kuuled kõigepealt olukorras, siis harjutad.
 
 Soojendus.
 
@@ -24,13 +24,13 @@ Küsimus. Kuidas ütled eesti keeles: We are going to anchorage? [long pause] Va
 
 Teine samm: ankur klüüsist välja ja kett seeklites.
 
-Walk out the anchor. Lasta ankrud välja! See tähendab, et ankur lastakse klüüsist välja rippuma.
+Walk out the anchors. Lasta ankrud välja! See tähendab, et ankrud lastakse klüüsist välja rippuma.
 
 Siis öeldakse, kui palju ketti välja lasta. Put three shackles in the water. Lasta välja kolm seeklit vette! Put two shackles in the pipe. Lasta välja kaks seeklit klüüsi! Put two shackles on deck. Lasta välja kaks seeklit tekki! Tekki tähendab siin ankrupeli peale.
 
 Kui on vaja ketti tagasi võtta: Walk back port anchor one and a half shackles. Võtke tagasi vasakut ankrut poolteist seeklit!
 
-Küsimus. Mida tähendab Walk out the anchor? [long pause] Vastus. Lasta ankrud välja. Ankur lastakse klüüsist välja rippuma.
+Küsimus. Mida tähendab Walk out the anchors? [long pause] Vastus. Lasta ankrud välja, klüüsist välja rippuma.
 
 [pause]
 
@@ -66,7 +66,7 @@ Put three shackles in the water. [long pause] Lasta välja kolm seeklit vette!
 
 Hold on port cable. [long pause] Kett kinni!
 
-Walk out the anchor. [long pause] Lasta ankrud välja!
+Walk out the anchors. [long pause] Lasta ankrud välja!
 
 Check the cable. [long pause] Ketti kinni pidada!
 
