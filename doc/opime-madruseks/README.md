@@ -7,7 +7,7 @@ Each track is plain text, ready to paste into ElevenLabs.
 |---|---|
 | [`tekst.md`](tekst.md) | Text version of the photographed pages. It includes the tables, figure labels, notes on the book's English errors and a list of corrected typos. |
 | [`rajad/`](rajad/) | Course tracks. Each file is one ElevenLabs generation of under 5,000 characters. |
-| [`mp3/`](mp3/) | The finished audio, named like the track files. **Done: `00`, `07`, `20` (3 of 29).** |
+| [`mp3/`](mp3/) | The finished audio, named like the track files. **Done: `00`–`03`, `07`, `20` (6 of 29).** |
 
 The source is `doc/opime-madruseks.zip`, which holds 14 phone photos, on branch `app-v1` (commit `e1049fd`).
 **Pages 111 and 117–118 were not photographed.** Page 111 has the helm orders and pages 117–118 cover stopping a leak.
@@ -21,7 +21,7 @@ The course says those pages are missing and does not guess their content. Adding
    - language *Estonian* (the page starts on *Auto*)
    - stability 50%, similarity 75%, clone strength 0%
    - MP3, 44.1 kHz, 128 kbps
-2. Generate track `00`, the drill track `07` and track `20` first. Check three things:
+2. Track `00`, the drill track `07` and track `20` are made. Listen to them before making the rest. Check three things:
    - Is the `[long pause]` long enough to say the answer?
    - Do the English commands sound English?
    - In the summary of track `20`, does *Aa-klass on... [long pause]* sound like a sentence you are meant to finish?
@@ -32,10 +32,10 @@ The course says those pages are missing and does not guess their content. Adding
 4. Save each MP3 in `mp3/`, named like its file, for example `03-ankrule-minek-teine-osa.mp3`, so the tracks sort in order.
 
 The whole course is about 98,000 characters. ElevenLabs bills 1 credit per character, and every regeneration
-costs extra. The 26 tracks still to make need about 90,200 credits. A free account has 10,000.
+costs extra. The 23 tracks still to make need about 80,800 credits. A free account has 10,000.
 
-Measured in the first three tracks: `[long pause]` lasts about 3 seconds in `00`, but only about 1.5 seconds in
-drill `07`. That is short for saying an answer aloud, so listen to `07` before making the rest.
+Measured in the first six tracks: `[long pause]` lasts about 3 seconds in `00`, but only 1.5 to 2 seconds in
+`01`, `02`, `03`, `07` and `20`. That is short for saying an answer aloud.
 
 ## How it teaches
 
