@@ -28,3 +28,5 @@ Then:
    helmsman track, and a leak-stopping track before the cement-box track. Renumber the files so the
    order stays right, and add the helm orders to the review and drill tracks.
 3. Update the track table in `doc/opime-madruseks/README.md`.
+
+_GitHub issue #3 — end the commit subject with `(#3)`._
