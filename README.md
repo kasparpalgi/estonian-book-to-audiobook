@@ -63,7 +63,6 @@ Fix the cause, then long-press the card → *Retake page*.
 
 ```sh
 npm install
-npx playwright install chromium   # first time only
 npm run dev        # http://localhost:5173
 npm test           # unit tests
 npm run e2e        # browser test (OCR + ElevenLabs mocked)
